@@ -28,4 +28,4 @@ Olen harjunud enda töö ajal umbes iga 1,5 tunni tagant 15-minutilisi pause teg
 
 Homme on mul isiklik plaan end andmebaasi ja frontendi ühendamisega tegeleda ning võiksin ka rohkem rahu säilitada, kui asjad ei tööta või ei õnnestu.
 
-# Esmaspäev 09.06
+# Teisipäev 10.06
