@@ -9,7 +9,7 @@ See võib hõlmata:
 - ...
 
 ## 09.06
-Nagu esimesel päeval ikka, oli alguses parajalt segadust. Olime enesekindlad ja arvasime, et suudame olemasoleva vanilla JavaScripti, HTML-i ja CSS-i kiiresti Reactile ümber tõsta – mõtlesime, et viie minutiga on asi selge. Tegelikkus osutus siiski keerulisemaks: paari tunni möödudes saime aru, et Reacti käima panemine ja sellega kohanemine kulutab rohkem aega ja energiat, kui meil hetkel võimalik panustada. Seetõttu otsustasime jätkata olemasoleva tehnoloogiaga ja keskenduda sisulisele tööle.
+Nagu esimesel päeval ikka, oli alguses parajalt segadust. Olime enesekindlad ja arvasime, et suudame olemasoleva vanilla JavaScripti, HTML-i ja CSS-i kiiresti Reactile ümber tõsta – mõtlesime, et viie minutiga on asi selge. Tegelikkus osutus siiski keerulisemaks: paari tunni möödudes saime aru, et Reacti käima panemine ja sellega kohanemine kulutab rohkem aega ja energiat, kui meil hetkel võimalik panustada. Seetõttu otsustasime jätkata olemasoleva tehnoloogiaga ja keskenduda sisulisele tööle. Lisaks installis igaüks endale arvutisse Dockeri, mis võttis küll veidi aega aga sain hakkama ka sellega lõpuks.
 
 Õnneks liitus meiega Sven, kes hakkas koos Lisette ja Triinuga kohe Backendi arendama. See võimaldas ülejäänud tiimil keskenduda Frontendile. Esimesi edusamme saime ka kirja panna: õnnestus erinevad lehed omavahel ühendada ning sisse logimise funktsionaalsus hakkas tööle.
 
