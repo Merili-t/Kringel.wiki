@@ -1,12 +1,3 @@
-See võib hõlmata:
-- arenduse osa (tehnilisi oskusi, ...)
-- meeskonnas toimetamist (koostööd, arutelusid, otsuseid, ...)
-- rolle (enda rolliga toimetulek, rollis püsimist, ...)
-- kliendisuhtlust 
-- enda ja/või meeskonna tööharjumusi ja nende muutumist
-- ...
-- mis tegin kuidas läks mida homme paremini
-
 # Esmaspäev 09.06
 
 Alustasin frontendi poolest lehtede ühendamisega 
