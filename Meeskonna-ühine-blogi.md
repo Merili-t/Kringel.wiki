@@ -8,7 +8,7 @@
 
 ***
 
-#09.06
+# 09.06
 
 ## Päeva plaan
 - Paigaldada Docker ja kõigil liikmetel see tööle saada
@@ -49,7 +49,7 @@ Hetkel veel vara harjumusi hinnata ja oskaks öelda vaid järgnevat:
 
 ***
 
-#10.06
+# 10.06
 
 ## Päeva plaan
 - 
@@ -73,7 +73,7 @@ Päeva suurim saavutus/ebaõnnestumine -
 
 ***
 
-#11.06
+# 11.06
 
 ## Päeva plaan
 - 
@@ -98,7 +98,7 @@ Päeva suurim saavutus/ebaõnnestumine -
 
 ***
 
-#12.06
+# 12.06
 
 ## Päeva plaan
 - 
@@ -122,7 +122,7 @@ Päeva suurim saavutus/ebaõnnestumine -
 
 ***
 
-#13.06
+# 13.06
 
 ## Päeva plaan
 - 
