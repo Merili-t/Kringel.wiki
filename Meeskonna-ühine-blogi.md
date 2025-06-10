@@ -65,26 +65,34 @@ Merili react võttis palju aega ja loengud tekitasid pooliku päeva tunde, täna
 - Valikvastuste dropdown õigeks teha
 - Testi koostamise back-end
 
-Svenil sai valmis registreerimise back-end
-
-fronend vastuste automaatkontroll
+läbi front-endi tuleb vastuste automaatkontroll
 
 ## Mis sai tehtud?
-- 
-Tegemata jäid: 
+- Login back-end ja registreerimise back-end tehtud
+- Sai korrastatud css ja kordused eemaldatud
+- Keemia kalkulaator on korras
+- Testi koostamisel sai lisatud dropdown valikvastustele ning lehtede ühenduse enam vähem korda
+Tegemata jäid: Andmebaasi ühendused front-end lehtedele jäi pooleli, füüsika/matemaatika kalkulaator ei ole korras
 
 ## Koostöö
-* 
+* Üks tiimiliige ei otsustanud tulla - Lisette. Mõjutas veidi ka teiste tööd, sest kõigil tekkisid vastavad tunded ja emotsioonid sellega seoses.
+* Ülejäänud meeskond suhtlesid omavahel päeva vältel ja aitasid üksteist kui vaja
+* Veidi rahulikum päev ja enamus ajast tegi iga üks oma asja, kui just liikmed ei tegelenud koos millegagi.
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim saavutus - sai valmis registreerimise back-end 
+Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väike ärevus, et ei jõua valmis
 
 ## Suhtlus kliendiga
-* 
+* Klient ei ole vastanud me meilidele.
 
 ## Rollidest
-* 
+* Kõik täitsid oma ülesandeid vastavalt enda rollidele ning Triinu aitas ka front-endi poolega.
 
 ## Meeskonna tööharjumuste analüüs
+- Lisette tööharjumus hilineda muutus - ta ei ilmunudki kohale. Helistasime ja kirjutasime talle mitmeid kordi kella 9-st 10ni ja kui me ta lõpuks kätte saime, ütles ta meile, et ta täna ei tule. Eks näis, mis järgnevatel päevadel toimub.
+
+## Homme
+* Läbi front-endi tuleb teha vastuste automaatkontroll
 
 ***
 
