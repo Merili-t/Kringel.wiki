@@ -63,6 +63,9 @@ Merili react võttis palju aega ja loengud tekitasid pooliku päeva tunde, täna
 - Andmebaasi ühendused front-end lehtedele
 - Füüsika/matemaatika kalkulaator korda
 - Valikvastuste dropdown õigeks teha
+- Testi koostamise back-end
+
+Svenil sai valmis registreerimise back-end
 
 fronend vastuste automaatkontroll
 
