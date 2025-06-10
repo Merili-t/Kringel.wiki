@@ -47,12 +47,22 @@ Hetkel veel vara harjumusi hinnata ja oskaks öelda vaid järgnevat:
 * Lisette hilines pea pool tundi ja teised olid kohal õigeaegselt nagu ikka.
 * Arutasime omavahel küsimusi ja otsuseid võib-olla liiga valjusti - taaskord nagu ikka.
 
+Triinu oli segaduses, üritas arusaada login ühendusest andmebaasiga ja homme üritab sellest päriselt arusaada, registreeimine parooli unustamine.
+Sven 
+Age segas react, tegi css ühtlustamist
+Sohpia segadus reactiga, lehtede ühendamine lahendaja vaates, kalkulaatori lahendused, millega ta homme tegeleb ja teda segab üldine müra ja et klassis pole õhku
+Merili react võttis palju aega ja loengud tekitasid pooliku päeva tunde, täna lehtede ühendamine, andmebaas homme teha ja segab, et Lisette hilineb koguaeg.
+
 ***
 
 # 10.06
 
 ## Päeva plaan
-- 
+- Saada korda Login back-end ja registreerimise back-end
+- Teha korda CSS ja eemaldada kordused
+- Andmebaasi ühendused front-end lehtedele
+- Füüsika/matemaatika kalkulaator korda
+- Valikvastuste dropdown õigeks teha
 
 ## Mis sai tehtud?
 - 
