@@ -30,6 +30,7 @@ Tegemata jäid: registreerimise front-end ja back-end ühendamine, kuna muu võt
 * Omavahel suhtlesime, arutasime ning aitasime teineteist kui oli küsimusi.
 * Langetasime ühiselt otsuse ikkagi react.js-i mitte kasutada, kuna 4 liiget ei olnud seda varem õppinud ning see protsess osutus oodatust palju aega nõudvamaks ning keerulisemaks. Kui praktika lõpupoole aega jääb, siis võib-olla õpime ikkagi reacti ära ning teeme HTMLi osad reacti ümber.
 * Aitasime üksteisel Docker tööle saada ning sellega juba katsetada.
+* Lisette koostöö ei olnud nii hea kui ta võiks, sest me leppisime kokku, et kuna me ei kasuta esialgu react.js-i, siis ta pidi enda front-end lehed ümber tegema Vanilla HTML-iks, aga kuna ta kohale ei tulnud pidi seda tema asemelt tegema Triinu. Samuti läks nüüd back-endi osa suuresti Sveni kaela (vaeseke).
 
 Päeva suurim saavutus - sisse logimise back-end ja front-endi ühendus töötab.
 
