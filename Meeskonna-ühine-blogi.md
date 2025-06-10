@@ -64,6 +64,8 @@ Merili react võttis palju aega ja loengud tekitasid pooliku päeva tunde, täna
 - Füüsika/matemaatika kalkulaator korda
 - Valikvastuste dropdown õigeks teha
 
+fronend vastuste automaatkontroll
+
 ## Mis sai tehtud?
 - 
 Tegemata jäid: 
