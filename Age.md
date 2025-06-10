@@ -29,3 +29,14 @@ Olen harjunud enda töö ajal umbes iga 1,5 tunni tagant 15-minutilisi pause teg
 Homme on mul isiklik plaan end andmebaasi ja frontendi ühendamisega tegeleda ning võiksin ka rohkem rahu säilitada, kui asjad ei tööta või ei õnnestu.
 
 # Teisipäev 10.06
+
+Täna tegelesin põhiliselt ainult css failide korrastamisega, mis tähendab, et ühtlustasin lehtede stiile ning eemaldasin suuremad kordused. See oli ka üks minu rollidest - ühtlustada veebilehe disaini. Samuti organiseerisin repos main-frontend kausta paremini - panin kõik HTMLi, CSSi, PHP ja scripti failid oma vastavatesse kaustadesse ning vastavalt muutsin ka kõikides failides failide vahelise ühenduse teekondi, et nupud ja muu kõik töötaks. 
+
+Kuna me ei leppinud enne praktikat kokku, et kõik failid ja muu tuleb koostada inglise keeles, siis oli täna minu teha ka failide nimede muutmine eesti keelest inglise keelde. See võttis kohutavalt palju aega. Sven andis küll mulle soovituse kasutada frame worki, et ei peaks kogu seda õlesannet käsitsi teha, aga kuna ma ei ole seda õppinud, siis ma ei teinud seda. Frame worki õppimine oleks ka võtnud liiga kaua aega.
+
+Põhiline mida ma täna õppisin:
+* Tiimiga tuleks enne koodi kirjutamist kokku leppida, mis keeles failide nimed ja muu on, et ei peaks pärast ühtlustamisega tühja tööd tegema
+* Mõistlik oleks ka juba projekti alguses failid õigetesse kaustadesse panna, et ei oleks vaja pärast tühja tööd teha
+* Kui faili teekond on näiteks src="index.html", siis on vale kui kirjutan koodi "/index.hmtl", kuna siis ei leia arvuti neid faile üles :)
+
+Põhiliselt tundsin, et tegin täna tühja tööd. 
