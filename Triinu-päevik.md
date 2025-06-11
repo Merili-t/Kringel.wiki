@@ -41,3 +41,22 @@ Tööharjumused ja nende muutumine:
 Lisette hilinemisest sai kohale mitte tulemine ning tundub, et tema ebausaldusväärsus saab paraku üha tüüpilisemaks. Teiste osas oli muu eilsele sarnane -- suuremate errorite puhul küsimused Svenile, kui ikka ise hakkama ei saa üldse; ülesannetejaotus, jätkuvalt veidi segadust dockeriga ja nii palju git commite, et sealt ei leia enam küll varsti edasi.
 
 ----------------------------------------------------------------------------------------------------------------------------
+
+## KOLMAPÄEV 11.06.2025 -- APIde ühendused ja muu
+
+Arenduse osa:
+Palju sai parandatud väiksemaid funktsionaalsuse osasid, tehtud API ühendusi jne. Ma sain mitmed väikesed funktsioonierrorid jms korda tehtud, kõige kauem näiteks võttis aega joonistuselemendi kustutamisfunktsiooni korda saamine. See oli vahepeal juba päris frustreeriv, aga lõpuks sai kena ja korralik. Nii palju kui Sven jõudis korda teha andmebaasiühendusi tegin mina ka js poolelt neile vastavaid API ühendusi, mida ma enne tänast ei osanud üldse teha, aga nüüd vist saan juba midagi aru. Mitmed neist veel ei tööta, aga debug-imine jääb homseks teha. Veel sain korrastada ja parandada vigu testCreation.js failis, mis on üks korralik megafail ja kuigi veidi segane ja pikk siis täitsa töötav. Lihtsustada veel jõuab ka hiljem.
+
+Meeskonnas toimetamisest:
+Täna oli koostöö ja tööjaotus väga sujuv ning Merili suutis täna oma uue tööhalduskatsetusega kogu töö väga sujuvaks muuta. Iga kord kui kellelgi sai ülesanne tehtud sai Merili käest uurida, mis järgmisena vajab tegemist ning nii sai kõik vajalik tehtud ning ei olnud liigset segadust nagu ma veidi varasematel päevadel olen tundnud.
+
+Rollid:
+Merili oli kindlalt ja ikka meeskonna juhi positsioonis ning muutub selles rollis aina paremaks, täna suutis eriti hästi ülesannete-jaotust hallata jne. Muus osas jäi jaotus võrdlemisi samaks -- Sven ehitas backendi, mina olin pool-backend (API) ja pool-frontend ning meie digimeedia-trio olid frontendi poolel.
+
+Kliendisuhtlust:
+Merili saatis kliendile veel ühe kirja ekraanilindistusega, et näidata kliendile meie praegust seisu ja uurida tagasisidet, küsida paar täpsustavat küsimust.
+
+Tööharjumused ja nende muutumine:
+Lisette lahkus grupist, aga teistel meil läheb töörütm järjest sujuvamaks. Sven teeb eelkõige omaette tööd, sest ega meist teistest talle väga kasu ei ole paraku. Ülejäänud jagasime rolle vastavalt sellele, kuidas ja kui kaua kellelgi millegagi läks ja siis sujuvalt sai Merili käest ülesandeid juurde uurida vms. Lõunal käisime ca 13-paiku, Sven käis hiljem. 
+
+----------------------------------------------------------------------------------------------------------------------------
