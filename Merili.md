@@ -23,3 +23,14 @@ Minu proovikiviks täna oli tegeleda testi koostamise leheküljega, kuhu oli vaj
 
 Tiimi omavaheline suhtlus on siiani hea, räägime ja arutame ning vajadusel aitame üksteist. Välja arvatud Lisette, kes ei suhtle. Samamoodi on kõik liikmed jäänud enda rollidele kindlaks. 
 
+## 11.06
+Alustasin tänast päeva teadmisega, et Lisette ei jätka meiega praktikumis, mistõttu on tiimis nüüdsest üks liige vähem. Päeva jooksul ilmnes ka, et osa Lisette pooleliolevatest töödest mõjutas andmebaasi ühenduse loomist, pikendades sellega Svenni töömahtu.
+
+Päev algas tiimikoosolekuga, kus arutasime läbi ülesanded, mida saame ära teha enne, enne kui andmebaasi ühendus on loodud.Määrasin kõigile ülesanded ning asusin ka enda omasid täitma. Minu vastutusalaks jäi testi koostamise lehe täiustamine: korrastasin matrikseid, ühtlustasin nuppude värviskeemi ning parandasime pildi lisamise funktsionaalsuse, mis oli vahepeal katki läinud. Suurim õppetund sellest oli, et põhjalik ja läbimõeldud töö juba algfaasis aitab hilisemat ajamahukat ümbertegemist vältida: väikeste disainivigade parandamine hiljem osutus üllatavalt aeganõudvaks.
+
+Lisaks oma tööülesannetele pidin jooksvalt ka teistele tiimiliikmetele sobivaid ülesandeid leidma. Päeva lõpuks muutus see keerulisemaks, kuna enamik ettevalmistavaid töid on praeguseks juba tehtud. Hetkel ootame andmebaasi ühenduse (endpointide) ja backendi valmimist, et saaksime küsimuste loomise loogika ühendada frontendiga ning alustada küsimuste koostamise ja kuvamise arendusega.
+
+Saatsin ka kliendile ülevaatliku e-kirja, kus jagasin tehtud tööde kokkuvõtet, lisasin video küsimuste loomise lehe hetkeseisust ning esitasin mõned täpsustavad küsimused. Plaanis on homme või ülehomme kokku leppida kohtumine järgmise nädala teisipäevaks, et tutvustada seni tehtut näost-näkku ja saada tagasisidet.
+
+Võrreldes kahe eelmise päevaga venis tänane ning päeva lõpu poole oli veidi raske teistele ülesandeid mõelda mida ei ole veel ära tehtud. 
+
