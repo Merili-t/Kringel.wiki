@@ -122,7 +122,8 @@ Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väi
 Tegemata jäid: 
 
 ## Koostöö
-* 
+* Koostöö muutus - Lisette otsustas meeskonnast lahkuda
+* Pea kogu back-endi pool läks nüüd ainult Sveni õlule 
 
 Päeva suurim saavutus/ebaõnnestumine - 
 
