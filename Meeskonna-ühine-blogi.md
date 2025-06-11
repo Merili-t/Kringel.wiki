@@ -126,6 +126,8 @@ Tegemata jäid: API ühendused pole lisatud, aga teoorias mingid töötavad
 
 Päeva suurim saavutus - Andmebaaside end-pointid said valmis, testi koostamise leht on disaini poolest valmis, välja arvatud füüsika kalkulaator
 
+Mainimist vajab ka, et Triinu hakkas enam vähem aru saama API ühendustest juhuuu!
+
 ## Suhtlus kliendiga
 * Kliendile meil, kus on video meie veebilehest ja selle töötamisest, mõned küsimused neile ning andsime teada, et tegime turvalisuse pärast ka adminile oma vaated lehele.
 
