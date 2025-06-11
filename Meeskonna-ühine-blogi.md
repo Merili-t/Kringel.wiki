@@ -105,7 +105,7 @@ Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väi
 - Andmebaasi ühendused 
 - Küsimuste koostamise js korda ja lihtsamalt
 - Ettevalmistus API ühendusteks lehtedel
-- admin nupp kontoloomine, admini leht korda teha
+- admin nupp kontoloomine, admini leht korda teha - Age
 - kliendiga suhtlus, et kas neile kõik sobib testi koostamise osas ja nii
 - login lehel ära võtta loo konto võimalus 
 - lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetus võimalused 
@@ -128,7 +128,7 @@ Tegemata jäid:
 Päeva suurim saavutus/ebaõnnestumine - 
 
 ## Suhtlus kliendiga
-* 
+* Kliendile meil, kus on video meie veebilehest ja selle töötamisest, mõned küsimused neile ning andsime teada, et tegime turvalisuse pärast ka adminile oma vaated lehele
 
 ## Rollidest
 * 
