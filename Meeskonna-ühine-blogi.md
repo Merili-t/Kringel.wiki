@@ -111,29 +111,35 @@ Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väi
 - lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetuse võimalused 
 
 ## Mis sai tehtud?
-- Andmebaasi ühendused valmis?
+- Andmebaasi endpointid tehtud
+- Küsimuste loomise js sai korda
 - API ühenduste katsetused
 - Küsimuste koostamise js sai enam vähem korralikumaks
 - Admini leht on korras ja töötav ning kõik vajalikud funktsioonid olemas
 - Login leht on korda tehtud
 - Avalikule avalehele on lisatud kalkulaatorite ja keemia joonistuse juhendid ja katsetuse võimalused 
 
-Tegemata jäid: Küsimuste loomise js on endiselt väga pikk ja kohmakas, API ühendused pole kõik lisatud
+Tegemata jäid: API ühendused pole lisatud, aga teoorias mingid töötavad 
 
 ## Koostöö
 * Koostöö muutus - Lisette otsustas meeskonnast lahkuda
 * Pea kogu back-endi pool läks nüüd ainult Sveni õlule 
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim saavutus - Andmebaaside end-pointid said valmis, testi koostamise leht on disaini poolest valmis, välja arvatud füüsika kalkulaator
 
 ## Suhtlus kliendiga
-* Kliendile meil, kus on video meie veebilehest ja selle töötamisest, mõned küsimused neile ning andsime teada, et tegime turvalisuse pärast ka adminile oma vaated lehele
+* Kliendile meil, kus on video meie veebilehest ja selle töötamisest, mõned küsimused neile ning andsime teada, et tegime turvalisuse pärast ka adminile oma vaated lehele.
 
 ## Rollidest
-* 
+* Merili tööjaotus oli parem ning kogu meeskonna haldamine tema poolt oli parem kui eile (mitte et sellel midagi viga oleks olnud)
+* Lisette roll läks üle Svenile ning teised püsisid enda rollides
 
 ## Meeskonna tööharjumuste analüüs
+* Tööharjumused otseselt ei muutunud, lihtsalt pidime kohanema, et meid on nüüd üks vähem ja pidime aru saama lahkunud liikme koodist ilma temalt selle kohta küsimata
 
+### Homme
+* API ühendused andmebaasiga
+* Dropdown menüü korda - füüsika kalkulaator
 
 ***
 
