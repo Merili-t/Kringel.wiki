@@ -24,6 +24,7 @@
 - Sai ühendatud front-end ja back-end sisselogimisel
 - Andmebaasi sai täiendatud ning lisasime juurde tabeleid
 - Avalehe vaade sai korda tehtud ning muuga ühendatud
+
 Tegemata jäid: registreerimise front-end ja back-end ühendamine, kuna muu võttis oodatust kauem aega; Vanilla HTML-i me reacti ümber ei teinud, kuna see oli liiga aega nõudev ja otsustasime fookuse esialgu tähtsamatele asjadele panna.
 
 ## Koostöö
@@ -73,6 +74,7 @@ läbi front-endi tuleb vastuste automaatkontroll
 - Sai korrastatud css ja kordused eemaldatud
 - Keemia kalkulaator on korras
 - Testi koostamisel sai lisatud dropdown valikvastustele ning lehtede ühenduse enam vähem korda
+
 Tegemata jäid: Andmebaasi ühendused front-end lehtedele jäi pooleli, füüsika/matemaatika kalkulaator ei ole korras
 
 ## Koostöö
@@ -81,6 +83,7 @@ Tegemata jäid: Andmebaasi ühendused front-end lehtedele jäi pooleli, füüsik
 * Veidi rahulikum päev ja enamus ajast tegi iga üks oma asja, kui just liikmed ei tegelenud koos millegagi.
 
 Päeva suurim saavutus - sai valmis registreerimise back-end 
+
 Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väike ärevus, et ei jõua valmis
 
 ## Suhtlus kliendiga
