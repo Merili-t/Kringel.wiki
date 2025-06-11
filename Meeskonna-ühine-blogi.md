@@ -108,18 +108,17 @@ Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väi
 - admin nupp konto loomine, admini leht korda teha
 - kliendiga suhtlus, et kas neile kõik sobib testi koostamise osas ja nii
 - login lehel ära võtta loo konto võimalus 
-- lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetus võimalused 
+- lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetuse võimalused 
 
 ## Mis sai tehtud?
-- Andmebaasi ühendused 
-- Küsimuste koostamise js korda ja lihtsamalt
-- Ettevalmistus API ühendusteks lehtedel
-- admin nupp kontoloomine, admini leht korda teha
-- kliendiga suhtlus, et kas neile kõik sobib testi koostamise osas ja nii
-- login lehel ära võtta loo konto võimalus 
-- lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetus võimalused 
+- Andmebaasi ühendused valmis?
+- API ühenduste katsetused
+- Küsimuste koostamise js sai enam vähem korralikumaks
+- Admini leht on korras ja töötav ning kõik vajalikud funktsioonid olemas
+- Login leht on korda tehtud
+- Avalikule avalehele on lisatud kalkulaatorite ja keemia joonistuse juhendid ja katsetuse võimalused 
 
-Tegemata jäid: 
+Tegemata jäid: Küsimuste loomise js on endiselt väga pikk ja kohmakas, API ühendused pole kõik lisatud
 
 ## Koostöö
 * Koostöö muutus - Lisette otsustas meeskonnast lahkuda
