@@ -114,7 +114,6 @@ Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väi
 - Andmebaasi endpointid tehtud
 - Küsimuste loomise js sai korda
 - API ühenduste katsetused
-- Küsimuste koostamise js sai enam vähem korralikumaks
 - Admini leht on korras ja töötav ning kõik vajalikud funktsioonid olemas
 - Login leht on korda tehtud
 - Avalikule avalehele on lisatud kalkulaatorite ja keemia joonistuse juhendid ja katsetuse võimalused 
