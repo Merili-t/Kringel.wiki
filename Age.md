@@ -39,4 +39,16 @@ Põhiline mida ma täna õppisin:
 * Mõistlik oleks ka juba projekti alguses failid õigetesse kaustadesse panna, et ei oleks vaja pärast tühja tööd teha
 * Kui faili teekond on näiteks src="index.html", siis on vale kui kirjutan koodi "/index.hmtl", kuna siis ei leia arvuti neid faile üles :)
 
-Põhiliselt tundsin, et tegin täna tühja tööd. 
+Põhiliselt tundsin, et tegin täna tühja tööd.
+
+# Kolmapäev 11.06
+
+Tänase päeva suur õppetund ja meeldetuletus oli, et on väga oluline mis järjekorras on HTML failis scriptidele ja CSS failidele viidatud. Scripti failide puhul kui järjekord on vale, siis ei pruugi asjad tööle minna. Näiteks selleks, et popup delete.js tööle läheks, peab olema HTMLis enne viidatud popuphelper.js-ile ja seejärel delete.js-le. CSS järjekordade puhul kirjutab kõige viimasena viidatud CSS fail üle eelnevalt viidatud CSS failide sisu.
+
+Täna oli vaja ka kohaneda sellega, et üks tiimiliige lahkus, mul endale see suurt mõju ei avaldanud, aga oli vaja sellega seoses teisi aidata ja toetada.
+
+Täna tegin:
+* Tegin admini lehed korda - ühtlustasin stiili, lisasin konto koostamise nupu ning ühendasin oma vahel lehed
+* Pop-upid admini lehtedele - kustuta konto ja muuda parool popupid
+* Eemaldasin login lehelt üleliigsed funktsioonid näiteks 
+* Üritasin css faile puhastada ja eemaldada kordused - lõpuni ei jõudnud
