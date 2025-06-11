@@ -1,6 +1,3 @@
-# TRIINU SUVEPRAKTIKA BLOGI
-
-----------------------------------------------------------------------------------------------------------------------------
 ## ESMASPÄEV 09.06.2025 -- sissejuhatus
 
 Arenduse osa:
@@ -21,7 +18,9 @@ Merili saatis kliendile ühe kirja selle osas, et jääb siis plaan anda lõpus 
 
 Tööharjumused ja nende muutumine:
 Hetkel veel vara harjumusi hinnata, palju öelda ei oska... Lisette jäi harjumuspäraselt hiljaks ja suhtles natuke vähe, tema tegevuste osas on teistel meil veidi segadust. 
+
 ----------------------------------------------------------------------------------------------------------------------------
+
 ## TEISIPÄEV 10.06.2025 -- Ühenduste üritused
 
 Arenduse osa:
