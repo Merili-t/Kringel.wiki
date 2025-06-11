@@ -1,7 +1,7 @@
-TRIINU SUVEPRAKTIKA BLOGI
+# TRIINU SUVEPRAKTIKA BLOGI
 
 ----------------------------------------------------------------------------------------------------------------------------
-ESMASPÄEV 09.06.2025 -- sissejuhatus
+## ESMASPÄEV 09.06.2025 -- sissejuhatus
 
 Arenduse osa:
 Algne plaan oli õppida selgeks react ja teha siiani valminud js ja html failid sellega vastavalt ümber. See paraku osutus liiga keeruliseks ning seega langetasime otsuse, et see jääb mõneks teiseks projektiks, et mitte liigselt aega kulutada.Hakkasime siis tegelema hoopis front-end ja back-end ühendustele. See osutus arvatust oluliselt keerulisemaks ja võttis pea terve ülejäänud päeva.
@@ -22,7 +22,7 @@ Merili saatis kliendile ühe kirja selle osas, et jääb siis plaan anda lõpus 
 Tööharjumused ja nende muutumine:
 Hetkel veel vara harjumusi hinnata, palju öelda ei oska... Lisette jäi harjumuspäraselt hiljaks ja suhtles natuke vähe, tema tegevuste osas on teistel meil veidi segadust. 
 ----------------------------------------------------------------------------------------------------------------------------
-TEISIPÄEV 10.06.2025 -- Ühenduste üritused
+## TEISIPÄEV 10.06.2025 -- Ühenduste üritused
 
 Arenduse osa:
 Eesmärk oli võimalikult palju andmebaasiühendusi toimima saada, eelkõige login, createAccount ja paroolivahetus. Paroolivahetuse otsustasime muuta hoopis admin-lehe teemaks, kus siis vastavalt adminkonto saab kõiki kontosid hallata. Selle disain sai samuti valmis tehtud, kuid veel mitte teistega ühendatud.Palju sai ümber tehtud ka failihaldust ning sellele vastavalt erroreid lahendatud. Ettevalmistused said tehtud veel paari andmebaasiühenduse reaalseks töötamiseks, kuigi lõpuni valmis need veel ei saanud. Samuti sai Lisette tehtud frontend osa tehtud ümber, sest kuigi kokku oli lepitud js+html kasutus ning reacti kasutamist vaid kaalutud, siis Lisette oli siiski teinud oma osa kasutades reacti ning tema enda puudumisel tuli meil teistel välja nuputada, kuidas see js+html 
