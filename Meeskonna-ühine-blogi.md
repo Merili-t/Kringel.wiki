@@ -100,10 +100,23 @@ Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väi
 # 11.06
 
 ## Päeva plaan
-- 
+- Andmebaasi ühendused 
+- Küsimuste koostamise js korda ja lihtsamalt
+- Ettevalmistus API ühendusteks lehtedel
+- admin nupp kontoloomine, admini leht korda teha
+- kliendiga suhtlus, et kas neile kõik sobib testi koostamise osas ja nii
+- login lehel ära võtta loo konto võimalus 
+- lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetus võimalused 
 
 ## Mis sai tehtud?
-- 
+- Andmebaasi ühendused 
+- Küsimuste koostamise js korda ja lihtsamalt
+- Ettevalmistus API ühendusteks lehtedel
+- admin nupp kontoloomine, admini leht korda teha
+- kliendiga suhtlus, et kas neile kõik sobib testi koostamise osas ja nii
+- login lehel ära võtta loo konto võimalus 
+- lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetus võimalused 
+
 Tegemata jäid: 
 
 ## Koostöö
