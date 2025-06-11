@@ -67,7 +67,6 @@ Merili react võttis palju aega ja loengud tekitasid pooliku päeva tunde, täna
 - Valikvastuste dropdown õigeks teha
 - Testi koostamise back-end
 
-läbi front-endi tuleb vastuste automaatkontroll
 
 ## Mis sai tehtud?
 - Login back-end ja registreerimise back-end tehtud
