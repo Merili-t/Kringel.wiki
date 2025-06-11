@@ -105,7 +105,7 @@ Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väi
 - Andmebaasi ühendused 
 - Küsimuste koostamise js korda ja lihtsamalt
 - Ettevalmistus API ühendusteks lehtedel
-- admin nupp kontoloomine, admini leht korda teha - Age
+- admin nupp konto loomine, admini leht korda teha
 - kliendiga suhtlus, et kas neile kõik sobib testi koostamise osas ja nii
 - login lehel ära võtta loo konto võimalus 
 - lisada avalikule avalehele kalkulaatorite ja keemia joonistuse juhendid ja katsetus võimalused 
