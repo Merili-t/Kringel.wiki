@@ -32,5 +32,19 @@ Lisaks oma tööülesannetele pidin jooksvalt ka teistele tiimiliikmetele sobiva
 
 Saatsin ka kliendile ülevaatliku e-kirja, kus jagasin tehtud tööde kokkuvõtet, lisasin video küsimuste loomise lehe hetkeseisust ning esitasin mõned täpsustavad küsimused. Plaanis on homme või ülehomme kokku leppida kohtumine järgmise nädala teisipäevaks, et tutvustada seni tehtut näost-näkku ja saada tagasisidet.
 
-Võrreldes kahe eelmise päevaga venis tänane ning päeva lõpu poole oli veidi raske teistele ülesandeid mõelda mida ei ole veel ära tehtud. 
+Võrreldes kahe eelmise päevaga venis tänane ning päeva lõpu poole oli veidi raske teistele ülesandeid mõelda mida ei ole veel ära tehtud.
+
+
+##12.06
+Hommik algas sellega, et otsisime koolist üles Jaagupi, kes aitas meil paremini aru saada sisselogimisel tekkinud errorist. Nagu tavaks saanud, tegime ka väikese tiimikoosoleku, kus jagasin kõigile väiksemad ülesanded, millega nad said kohe tegelema hakata.
+
+Minu enda ülesandeks oli proovida luua API-ühendus juhendilehe ja andmebaasi vahel, aga paraku see katse ei õnnestunud.
+
+Enne lõunat tuli meie errorit üle vaatama ka üks kooli IT-spetsialist (nime kahjuks ei saanudki teada). Saime temalt ausat ja kasulikku tagasisidet, mis pani mind tõsiselt mõtlema, kuhu meie projekt liigub ja kuidas seda lõpuks tööle saada. Tuli üsna selgelt välja, et kui samamoodi jätkame, siis valmis tootest on asi kaugel. Pärast seda väikest „külma dušši“ otsustasime korraks pausi teha ja lõunale minna, et pead selgeks mõelda.
+
+Pärast lõunat tegime uue tiimikoosoleku, kus arutasime läbi kõik need punktid, mille IT-mees välja tõi, ja mõtlesime, kuidas edasi minna. Ausalt öeldes tunnen siiani muret, sest soov on ju anda kliendile midagi, mis päriselt töötab – mitte lihtsalt poolik kood.
+
+Lisaks sellele suhtlesin päeva jooksul ka klientidega ja sain teada, et projekti lõppversioon antakse üle Toovale, kes hakkab tegelema selle üles panemisega. Leppisime ka kokku kohtumise teisipäevaks, et saaksime näidata, kuhu oleme jõudnud, ja kuulda nende tagasisidet.
+
+Aeg liigub väga kiiresti ja hetkel on tunne, et teha on veel tohutult palju, aga tähtaeg läheneb hirmsa hooga.
 
