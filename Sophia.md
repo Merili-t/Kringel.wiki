@@ -21,4 +21,4 @@ Tänane päev ei olnud just kõige parem. Sattusime suurema väljakutse ette nin
 
 Ühest küljest sain kalkulaatori lõpuks integreeritud ja tööle veebilehele. Natuke proovisin andmebaasi testandmeid sisestada, kuid kaugele ei jõudnud ja nii kui nii vaja asju veel ümber tõsta. Loodan, et suudame kõigi vajalike muudatustega õigeks ajaks valmis saada. Ei oska midagi rohkemat öelda täna kui, et sai korralikult järele mõelda ja üldine tiimi meeleolu langenud. 
 
-Ühe positiivse aspektina on Sven osutunud tõeliseks elupäästjaks – tema käest olen lühikese ajaga tohutult palju õppinud. 
+Ühe positiivse aspektina on Sven osutunud tõeliseks elupäästjaks ning olen tema käest lühikese ajaga tohutult palju õppinud. 
