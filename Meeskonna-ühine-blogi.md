@@ -149,23 +149,41 @@ Mainimist vajab ka, et Triinu hakkas enam vähem aru saama API ühendustest juhu
 ## Päeva plaan
 - API ühenduste testimine
 - Testi koostamine tööle
+* Dropdown menüü korda - füüsika kalkulaator
+* Kõik asjad on vaja korda teha - Githubi struktuur, andmebaasi ühendused, serveri poolne lehe kuvamine
 
 ## Mis sai tehtud?
-- 
-Tegemata jäid: 
+- Hommikul käisime Jaagupiga rääkimas ja ühte errorit andmebaasi väljadega seoses parandamas
+- Üritasime API ühendusi teha, aga need olid meil valesti tehtud nagu me hiljem teada saama
+- Dropdown menüü sai korda 
+- füüsika kalkulaatori 
+- Kuulasime põhjalikku tagasisidet ühelt ülikooli IT-kutilt
+
+Tegemata jäid: Endpointide ühendused jäid tegemata, kuna me teeme neid ümber ning API ühendused on poolikud
 
 ## Koostöö
-* 
+* Täna tuli välja, et kui me küsisime abi ühe erroriga autentimises, siis saime teada, et me ei suhtle piisavalt. Just back-endi ja front-endi poolte suhtlemine ei ole piisav. Oleksime pidanud rohkem oma vahel arutama ja küsima miks midagi kuidas teeb, et meil ei tekiks erroreid.
+* Tuleb välja, et koostöö ei ole ikkagi piisav. Kui leiame mõne errori või miski ei tööta nagu ta peab, siis me peame sellest andma meeskonnale teada, et me saaksime koos asja lahendada. Ära peame unustama mõtteviisi "See ei ole minu probleem, mina seda koodi ei kirjutanud".
+* "Suhelge, mõelge, arutlege"
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim saavutus - Sven tegi meile pikalt vaja läinud infotunnid ära ja me hakkasime veidi aru saama kuidas API ühendused tegelikult peaksid toimuma
+
+Päeva suurim ebaõnnestumine - meie suhtlus ei ole piisav ja koostöö ei ole hea. Meile ka öeldi "kui te samas vaimus jätkate, on teie rakendus töökõlbmatu"
 
 ## Suhtlus kliendiga
-* 
+* Klient vastas meie soovile kokku saada ja pakkus, et kohtume 17.06 kell 14:00, et meie edumaa üle vaadata ja tagasisidet anda.
 
 ## Rollidest
-* 
+* Püsisime rollides, enamus päevast ei defineerinud need me tegevust. Meeskonnajuht oli oma rollis - jagas ülesandeid, mida keegi teha saab vastavalt nende oskustele 
+
+Peame otsustama, kas jätkame samas vaimus või muudame oma suhtumist ja lahendusi, et rakendus oleks kasutatav. Kui samas vaimus jätkame ei ole me rakendus kasutatav. Mõistlik oleks kasutada mõnda raamistikku.
 
 ## Meeskonna tööharjumuste analüüs
+* Ei oska otseselt midagi siia tööharjumuste kohta lisada.
+* Meil täna lihtsalt motivatsioon langes oluliselt, kuna saime mitte kõige meeldivamat konstruktiivset tagasisidet ja see pani meid pikemalt järele mõtlema sellele, kuidas me edasi oma tööd teeme.
+
+### Homme
+* Teha korda andmebaasi ühendused
 
 ***
 
@@ -190,3 +208,141 @@ Päeva suurim saavutus/ebaõnnestumine -
 * 
 
 ## Meeskonna tööharjumuste analüüs
+
+### Homme
+*
+
+***
+
+# 16.06
+
+## Päeva plaan
+- 
+
+## Mis sai tehtud?
+- 
+Tegemata jäid: 
+
+## Koostöö
+* 
+
+Päeva suurim saavutus/ebaõnnestumine - 
+
+## Suhtlus kliendiga
+* 
+
+## Rollidest
+* 
+
+## Meeskonna tööharjumuste analüüs
+
+### Homme
+*
+
+***
+
+# 17.06
+
+## Päeva plaan
+- 
+
+## Mis sai tehtud?
+- 
+Tegemata jäid: 
+
+## Koostöö
+* 
+
+Päeva suurim saavutus/ebaõnnestumine - 
+
+## Suhtlus kliendiga
+* 
+
+## Rollidest
+* 
+
+## Meeskonna tööharjumuste analüüs
+
+### Homme
+*
+
+***
+
+# 18.06
+
+## Päeva plaan
+- 
+
+## Mis sai tehtud?
+- 
+Tegemata jäid: 
+
+## Koostöö
+* 
+
+Päeva suurim saavutus/ebaõnnestumine - 
+
+## Suhtlus kliendiga
+* 
+
+## Rollidest
+* 
+
+## Meeskonna tööharjumuste analüüs
+
+### Homme
+*
+
+***
+
+# 19.06
+
+## Päeva plaan
+- 
+
+## Mis sai tehtud?
+- 
+Tegemata jäid: 
+
+## Koostöö
+* 
+
+Päeva suurim saavutus/ebaõnnestumine - 
+
+## Suhtlus kliendiga
+* 
+
+## Rollidest
+* 
+
+## Meeskonna tööharjumuste analüüs
+
+### Homme
+*
+
+***
+
+# 20.06
+
+## Päeva plaan
+- 
+
+## Mis sai tehtud?
+- 
+Tegemata jäid: 
+
+## Koostöö
+* 
+
+Päeva suurim saavutus/ebaõnnestumine - 
+
+## Suhtlus kliendiga
+* 
+
+## Rollidest
+* 
+
+## Meeskonna tööharjumuste analüüs
+
+### Homme
+*
