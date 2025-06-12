@@ -52,3 +52,10 @@ Täna tegin:
 * Pop-upid admini lehtedele - kustuta konto ja muuda parool popupid
 * Eemaldasin login lehelt üleliigsed funktsioonid näiteks 
 * Üritasin css faile puhastada ja eemaldada kordused - lõpuni ei jõudnud
+
+# Neljapäev 12.06
+Päeva alguses üritasin endale selgeks teha API ühendused ning lisasin tekstisisu juhendite lehtedele. Sveni koostatud näidete põhjal enam vähem sain struktuuri selgeks, mille järel hakkasin Dockeri kaudu andmebaasi täiendama, et saaksin API ühendused koodi kirja panna. Selleni ma ei jõudnud, kuna siis tuli meile abiks üks ülikooli IT-kutt, kes aitas meil erroreid lahendada. Temalt saime aga tagasisidet, et meie kood ei ole ilus ning kui me samamoodi jätkame on meie rakendus töökõlbmatu. Tema rääkis, et meil oleks olnud targem ikkagi mõnda raamistikku frontendis kasutada, aga nüüd on selleks hilja, sest see on väga aega nõudev tegevus juba ja me enam ei jõua sellega tegeleda. Samuti rääkis ta ka, et me peaksime rohkem üksteisega suhtlema, et suuri erroreid vältida ning kui tekibki error, siis tuleb seda kogu meeskonnale rääkida mitte lootma, et keegi, kes selle koodiosa kirjutas, lahendab selle ära  Ausalt öeldes ma pärast seda ei teinud enam midagi, kuna Sven peab enne saama backendi poole korda, et ma saaks midagi edasi teha - API ühendusi - ja me koodi muuta. 
+
+Tänane õppetund:
+- Meeskonnas on kohutavalt oluline koostöö ja omavaheline suhtlus. Ma ise arvasin, et meil on hea koostöö, aga tuleb välja, et tegelikult see nii hea ei ole. 
+- Samuti tuleb ka jälgida, et ühel nupul ei ole kogemata kaks eventListeneri või muud sarnast funktsiooni. Ühel me nupul oli pandud HTMLi data-target ja js failis oli ka sellel üks eventListener, mis tekitas suure errori kui rakendust testisime.
