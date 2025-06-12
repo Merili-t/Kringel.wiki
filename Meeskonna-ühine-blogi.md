@@ -147,7 +147,8 @@ Mainimist vajab ka, et Triinu hakkas enam vähem aru saama API ühendustest juhu
 # 12.06
 
 ## Päeva plaan
-- 
+- API ühenduste testimine
+- Testi koostamine tööle
 
 ## Mis sai tehtud?
 - 
