@@ -35,7 +35,7 @@ Saatsin ka kliendile ülevaatliku e-kirja, kus jagasin tehtud tööde kokkuvõte
 Võrreldes kahe eelmise päevaga venis tänane ning päeva lõpu poole oli veidi raske teistele ülesandeid mõelda mida ei ole veel ära tehtud.
 
 
-##12.06
+## 12.06
 Hommik algas sellega, et otsisime koolist üles Jaagupi, kes aitas meil paremini aru saada sisselogimisel tekkinud errorist. Nagu tavaks saanud, tegime ka väikese tiimikoosoleku, kus jagasin kõigile väiksemad ülesanded, millega nad said kohe tegelema hakata.
 
 Minu enda ülesandeks oli proovida luua API-ühendus juhendilehe ja andmebaasi vahel, aga paraku see katse ei õnnestunud.
