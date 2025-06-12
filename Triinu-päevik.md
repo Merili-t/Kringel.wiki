@@ -60,3 +60,21 @@ Tööharjumused ja nende muutumine:
 Lisette lahkus grupist, aga teistel meil läheb töörütm järjest sujuvamaks. Sven teeb eelkõige omaette tööd, sest ega meist teistest talle väga kasu ei ole paraku. Ülejäänud jagasime rolle vastavalt sellele, kuidas ja kui kaua kellelgi millegagi läks ja siis sujuvalt sai Merili käest ülesandeid juurde uurida vms. Lõunal käisime ca 13-paiku, Sven käis hiljem. 
 
 ----------------------------------------------------------------------------------------------------------------------------
+## NELJAPÄEV 12.06.2025 -- Kõik on pahasti
+
+Arenduse osa:
+Hommikut alustasime erroriga, millega saime Jaagupi juures abi küsimas käia ning siis natukese aja pärast sai juba järgmise murega Jaagupi jutule mindud. Siis jõudis lõpuks sõidueksamilt kohale Sven, ning sain temaga hakata järjekordset errorit lahendama, mis meil ei õnnestunud. Küsisime abi veel kahelt õppejõult, enne kui toodi kohale keegi IT osakonnast, kes lõpuks leidis meil mitte lihtsalt vea vaid lühidalt öeldes ütles, et kõik on valesti. Ülejäänud päeva tegevus oli siiani tehtud API fetchide eemaldamine ja Sven teeb uuesti ühenduste süsteemi korda/ümber ja kõik on väga segane ja overwhelming. Just siis kui tundus, et hakkan asjast aru saama tuleb välja, et tuhkagi ei saa ma aru ning lõpuks oli minu jaoks kõik nii overwhelming, et käisin vahepeal vetsus nutmas. 
+
+Meeskonnas toimetamisest:
+Kui oli varem tekkinud tunne, et meil on meeskonnatöö ladus ja sujuv siis tuleb välja, vähemalt IT-mehe sõnul, et ei ole ja vaat et lausa puudub. Seega ma ei tea enam, minuarust oli nagu okei aga ju siis mitte? igatahes proovime nüüd rohkem veel suhelda ja arutada ja vahepeal tegime ka koosoleku kus asju veel eraldi läbi arutasime jne. Ehk läheb paremaks..
+
+Rollid:
+Ma ei tea.. Sven on tubli, me ülejäänud oleme nagu pea ees basseini sügavasse otsa visatud ja loodetavasti õpime enne ujuma kui jaks proovida otsa saab. Merili on jätkuvalt väga tubli ja haldab mingil määral kõike, kuigi osa on vist natuke rohkem Svenile üle antud, sest tema saab vähemalt aru, mis toimub.
+
+Kliendisuhtlust:
+Klient vastas meilitsi, sai kokku lepitud kohtumine teisipäevaks ning vastus, et anname koodi praktika lõpus üle Tanel Toovale.
+
+Tööharjumused ja nende muutumine:
+Motivatsioon langes täna kõigil järsult ja natuke abitu tunne on, hakkab tekkima väsimus ja kurnatus, sest nii palju on teha ja teadmisi-oskusi selle kõige tarvis ei tundu olevat piisavalt.
+
+----------------------------------------------------------------------------------------------------------------------------
