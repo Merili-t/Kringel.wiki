@@ -19,4 +19,6 @@ Tänane päev läks päris kiiresti. Avastasin, et minu kohalikus arvutis ei ole
 # 12.06
 Tänane päev ei olnud just kõige parem. Sattusime suurema väljakutse ette ning meie tänane töö seiskus. Saime tagasisidet ühe IT inimese käest, mis pani palju mõtlema. Ilma tema märkusteta ei oleks ma ise arusaanud, et meie senine lähenemine pole just kõige parem (ning kui oleksime samat teed edasi jätkanud, oleks meie kood muutunud mitte kasutuskõlblikuks). 
 
-Ühest küljest sain kalkulaatori lõpuks integreeritud ja tööle veebilehele. Natuke proovisin andmebaasi testandmeid sisestada, kuid kaugele ei jõudnud ja nii kui nii vaja asju veel ümber tõsta. Loodan, et suudame kõigi vajalike muudatustega õigeks ajaks valmis saada. Ei oska midagi rohkemat öelda täna kui, et sai korralikult järele mõelda ja üldine tiimi meeleolu langenud. Ühe positiivse aspektina on Sven osutunud tõeliseks elupäästjaks – tema käest olen lühikese ajaga tohutult palju õppinud. 
+Ühest küljest sain kalkulaatori lõpuks integreeritud ja tööle veebilehele. Natuke proovisin andmebaasi testandmeid sisestada, kuid kaugele ei jõudnud ja nii kui nii vaja asju veel ümber tõsta. Loodan, et suudame kõigi vajalike muudatustega õigeks ajaks valmis saada. Ei oska midagi rohkemat öelda täna kui, et sai korralikult järele mõelda ja üldine tiimi meeleolu langenud. 
+
+Ühe positiivse aspektina on Sven osutunud tõeliseks elupäästjaks – tema käest olen lühikese ajaga tohutult palju õppinud. 
