@@ -171,7 +171,7 @@ Päeva suurim saavutus - Sven tegi meile pikalt vaja läinud infotunnid ära ja 
 Päeva suurim ebaõnnestumine - meie suhtlus ei ole piisav ja koostöö ei ole hea. Meile ka öeldi "kui te samas vaimus jätkate, on teie rakendus töökõlbmatu"
 
 ## Suhtlus kliendiga
-* Klient vastas meie soovile kokku saada ja pakkus, et kohtume 17.06 kell 14:00, et meie edumaa üle vaadata ja tagasisidet anda.
+* Klient vastas meie soovile kokku saada ja pakkus, et kohtume 17.06 kell 14:00, et meie edumaa üle vaadata ja tagasisidet anda. Samuti rääkis klient, et praktika lõpus anname lihtsalt oma koodi ja muud Tanel Toovale üle.
 
 ## Rollidest
 * Püsisime rollides, enamus päevast ei defineerinud need me tegevust. Meeskonnajuht oli oma rollis - jagas ülesandeid, mida keegi teha saab vastavalt nende oskustele 
