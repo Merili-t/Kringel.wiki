@@ -59,3 +59,8 @@ Päeva alguses üritasin endale selgeks teha API ühendused ning lisasin tekstis
 Tänane õppetund:
 - Meeskonnas on kohutavalt oluline koostöö ja omavaheline suhtlus. Ma ise arvasin, et meil on hea koostöö, aga tuleb välja, et tegelikult see nii hea ei ole. 
 - Samuti tuleb ka jälgida, et ühel nupul ei ole kogemata kaks eventListeneri või muud sarnast funktsiooni. Ühel me nupul oli pandud HTMLi data-target ja js failis oli ka sellel üks eventListener, mis tekitas suure errori kui rakendust testisime.
+
+# Reede 13.06
+Täna ma esialgu üritasin arusaada kuidas meil nüüd parandatud backend töötab ja kuidas andmebaasi ühendused toimivad. Katsusin ka pikalt Testi koostamises panna tööle küsimuse lisamise nupp - see võttis mul kohutavalt kaua aega, kuna teiste arvutites see "Lisa" nupp töötas, aga mul mitte ja ma otsisin seda errorit väga kaua. Lõpuks tuli välja, et minu arvuti nõudis, et siin: <script type="module" src="../script/testCreation.js"></script> oleks kirjas scripti type, muidu skript tööle ei läinud. Kui Lisa nupp sai korda ei saanud ma oma arvutis testida kas "Lisa" ja "Lisa küsimus" töötavad, kuna mul ei olnud enda arvutis mingil põhjusel access lubatud ja seda miks ma välja ei nuputanud. Palusin Triinul enda nuppe testida, aga kuna tal oli ka omi asju vaja teha, võttis testimine oma aja. Päeva lõpus tegin ka veel stiili ühtlustamist natuke.
+
+Täna õppisin, et kui skripti fail on moodul, siis peab kindlasti skriptile viitamisel lisama skripti tüübi.
