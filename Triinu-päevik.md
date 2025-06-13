@@ -78,3 +78,21 @@ Tööharjumused ja nende muutumine:
 Motivatsioon langes täna kõigil järsult ja natuke abitu tunne on, hakkab tekkima väsimus ja kurnatus, sest nii palju on teha ja teadmisi-oskusi selle kõige tarvis ei tundu olevat piisavalt.
 
 ----------------------------------------------------------------------------------------------------------------------------
+## REEDE 13.06.2025 -- Kõik ei ole tegelikult nii pahasti
+
+Arenduse osa:
+Sven tegi eile meile uued juhendid ja muutis natuke fetchi süsteemi, tegi veel mingeid asju, ning kuigi ta ise täna tulla ei saanud siis meie ülesanne oli siis saada võimalikult palju andmebaasiühendusi korda ja tööle. Ja ausaltöeldes ei olnudki see kõige hullem asi ja mingihetk ma hakkasin mingitest asjadest VIST isegi arusaama. Iga kord kui jälle mõni ühendus tööle läks oli sama suur elevus kui siis, kui eile õhtul kodus sinise taeva pusletükkidele õiged kohad leidsin. Kõiki ühendusi veel korda ei saanud ja paljude puhul pole veel backend osa isegi korras, aga ma õppisin ära ka selle, kuidas aru saada, millel on milline route jne ning seega sain isegi Svenile nimekirja teha, et milliseid backend otsi veel teha on vaja.
+
+Meeskonnas toimetamisest:
+Tunda on väsimust, aga samal ajal oleme me ka kokkuhoidvad ja koos virisemine ainult ühendab.
+
+Rollid:
+Merilil tuli täna jälle ülesannete jagamine ja haldamine hästi välja ja ma arvan, et kasu oli ka sellest, et me leppisime kokku eelmisel päeval, mis plaan tänaseks on ja see tegi olukorra hallatavamaks. Sven oli veel eile õhtul-öösel ka väga tubli olnud backendi poolel ja ega me ilma selleta nii ilusti hakkama poleks ka täna saanud. 
+
+Kliendisuhtlust:
+Klient vastas meilitsi, sai kinnitatud teisipäevase kohtumise kellaaeg.
+
+Tööharjumused ja nende muutumine:
+Peale eilset shokki ja seda hirmu, mis tänase ees oli peab tõdema, et tegelikult vist ei olnud nii hull olukord kui eilsest kõlama jäi ning äkki me saame isegi hakkama. Olgu see õige või mitte, aga mulle praegune tööjaotuse süsteem sobib, kus saab Merili käest küsida mida teha on vaja ja ei pea ise suutma kõike korraga mõelda ja jälgida. Ma olen enda korda saadud ühenduste üle tegelikult ka väga väga uhke, kuigi osa minust kardab uhke olla või loota vms, sest viimane kord, kui mul tekkis tunne, et ma saan asjast aru ja midagi vist oskan siis läks kõik hoopis aiataha. Loodetavasti seekord mitte. 
+
+----------------------------------------------------------------------------------------------------------------------------
