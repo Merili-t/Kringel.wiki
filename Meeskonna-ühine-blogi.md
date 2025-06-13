@@ -197,29 +197,40 @@ Peame otsustama, kas jätkame samas vaimus või muudame oma suhtumist ja lahendu
 - Vastuste kuvamine
 
 ## Mis sai tehtud?
-- Kõik testid, testi info kuvamine
+- Kõik testid, testi info kuvamine - andmebaasi ühendused
 - Suur osa fetchidest tehtud
 - Testi koostamise nupud parandatud
-- Sisselogimine korda tehtud
+- Sisselogimine korda tehtud (taaskord)
+- Välja logimine töötab
+- Testi lahendaja juhendil on andmebaasi ühendused
+- Admini lehel töötab uue konto loomine
 
-Tegemata jäid: 
+Tegemata jäid: Küsimuste kuvamisel ja koostamisel on ühenduse probleemid, saab lisada detaile, 
 
 ## Koostöö
 * Jagasime küll ülesanded oma vahel ära, aga aitasime üksteist ja arutasime erroreid, et neile koos lahendus leida.
 * Hinnanguliselt ütleks, et püüdsime täna oma vahel rohkem suhelda ja koostööd teha
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim saavutus - saime Sveni abita palju API ühendusi tehtud
 
 ## Suhtlus kliendiga
-* 
+* Leppisime kokku täpse aja ja koha kliendiga kohtumiseks - Teisipäeval kell 15:20.
 
 ## Rollidest
-* 
+* Triinu oli täna kohutavalt tubli, ta sai meist kõige rohkem API ühendustest aru ja tegi enamus fetchid ära. Ta suuresti aitas ka teisi ning aitas me vigu ja erroreid parandada. Suur suur tänu ja kiitus Triinule. ( teda vist ei mõjutanud 13 ja reede halb maik:) )
 
 ## Meeskonna tööharjumuste analüüs
+* Suhtlesime kõik oma vahel rohkem kui varasemalt
 
-### Homme
-*
+## Edumaa analüüs
+* Veebilehe disain on põhimõtteliselt valmis
+* Frontend hakkab vaikselt töötama ning suur osa on tehtud. Paljud API ühendused töötavad - andmebaasist saab kätte testi detailid, sisse ja väljalogimine töötab. Vastuste kuvamise  Ainuke suurem mure koht on testi koostamine.
+* Kuna meil üks tiimiliige lahkus ja backend läks ainult Sveni õlule on tema koormus väga suur ja backendiga läheb veel aega. Põhiasjad on enam vähem olemas ja töötavad, vaja veel mõned ühendused andmebaasiga ära teha - täiteks meeskonna andmete sisestamise backend. Hinnanguliselt on backendist umbes pool valmis. Üheks suureks küsimärgiks on veel piltide ja videote andmebaasi salvestamine.
+* Kuna oleme pidanud tegema palju muudatusi ja kohanema ühest tiimiliikmest ilma jäämisega, siis plaan teha 13.06ks kõik enam vähem valmis, et uuel nädalal testida, ei ole täidetud. Oleme veidike graafikust maas.
+
+### Esmaspäeval
+* Näidisanmded andmebaasi
+* Vatsuste kuvamise andmebaasi ühendused
 
 ***
 
