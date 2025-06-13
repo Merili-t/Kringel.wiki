@@ -22,3 +22,6 @@ Tänane päev ei olnud just kõige parem. Sattusime suurema väljakutse ette nin
 Sain kalkulaatori lõpuks integreeritud ja tööle veebilehele, mis on hea, aga ilmselt tõstame kõike veel ümber. Natuke proovisin andmebaasi testandmeid sisestada, kuid kaugele ei jõudnud ja nii kui nii vaja asju veel ümber tõsta. Loodan, et suudame kõigi vajalike muudatustega õigeks ajaks valmis saada. Ei oska midagi rohkemat öelda täna kui, et sai korralikult järele mõelda ja üldine tiimi meeleolu langenud. 
 
 Ühe positiivse aspektina on Sven osutunud tõeliseks elupäästjaks ning olen tema käest lühikese ajaga tohutult palju õppinud. 
+
+13.06
+Tänane päev oli parem kui eilne, saime API ühendustega tegeleda rohkem ning päev läks päris kiiresti. Veel ei saanud valmis API ühendust testi lahendamisele, kuid päris palju muid saime tehtud. Tundsin, et polnud täna väga kasulik, ega teinud piisavalt oma osa, sest jäin errorite taha kinni.
