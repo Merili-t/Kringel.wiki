@@ -190,10 +190,15 @@ Peame otsustama, kas jätkame samas vaimus või muudame oma suhtumist ja lahendu
 # 13.06
 
 ## Päeva plaan
-- 
+- Fetchid
+- Testi koostamine - küsimuste POSTimine - Age
+- Testi kuvamine/detailide kuvamine
+- Kõik testid, testi info kuvamine
+- Vastuste kuvamine
 
 ## Mis sai tehtud?
 - 
+
 Tegemata jäid: 
 
 ## Koostöö
