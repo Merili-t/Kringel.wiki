@@ -48,3 +48,17 @@ Lisaks sellele suhtlesin päeva jooksul ka klientidega ja sain teada, et projekt
 
 Aeg liigub väga kiiresti ja hetkel on tunne, et teha on veel tohutult palju, aga tähtaeg läheneb hirmsa hooga.
 
+##13.06
+
+Päev algas traditsiooniliselt hommikuse koosolekuga, kus jagasin esialgsed ülesanded ja arutasime ühiselt, mida veel oleks vaja ära teha. Hommikul olin ka kontaktis klientidega – leppisime kokku teisipäevase kohtumise aja ja koha.
+
+Kuna Svenn täna meiega liituda ei saanud, pidime omal jõul hakkama saama. Mina võtsin ette allTest lehe fetch-ühenduse loomise, selle 
+töö käigus õppisin paremini ka sellest arusaama. Iseseisvalt suutsin ma kõrvaldada errorid, aga andmebaasist andmeid ikka ei tulnud. Lõpuks andsin oma koodijupi Triinule, kes tegi mõningad muudatusted ja asja tööle sai.
+
+Lõuna paiku koostasin Svenni jaoks ülevaatliku nimekirja vajaminevatest backend-töödest, et me saaksime ühendamistega jätkata. Samuti panin kokku frontendi poolse detailse to-do listi ja koondasin info juba tehtud tööde kohta.
+
+Peale lõunat asusin ühendama StudentContactFormi andmebaasiga. Ühendus õnnestus luua ilma errorideta, aga kuna vajalik endpoint hetkel puudub, ei saa veel kindlalt öelda, kas kõik toimib ootuspäraselt.
+
+Päeva jooksul toimus ka mitu lühikest arutelu, kus jagasime teadmisi ja hoidsime end üksteise tegemistega kursis. Kokkuvõttes õppisin täna kõige rohkem fetch-ühenduste kohta ja tutvusin ka backendiga, et mõista paremini kuidas see ühendamine siiski töötab.
+
+Võrreldes eilsega tunnen, et asjad hakkavad vaikselt paika loksuma. Iga päevaga kogun uusi teadmisi, ja see tunne, et õpin pidevalt midagi juurde, on tõeliselt motiveeriv ja innustav.
