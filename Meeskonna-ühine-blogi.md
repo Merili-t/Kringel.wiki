@@ -197,12 +197,16 @@ Peame otsustama, kas jätkame samas vaimus või muudame oma suhtumist ja lahendu
 - Vastuste kuvamine
 
 ## Mis sai tehtud?
-- 
+- Kõik testid, testi info kuvamine
+- Suur osa fetchidest tehtud
+- Testi koostamise nupud parandatud
+- Sisselogimine korda tehtud
 
 Tegemata jäid: 
 
 ## Koostöö
-* 
+* Jagasime küll ülesanded oma vahel ära, aga aitasime üksteist ja arutasime erroreid, et neile koos lahendus leida.
+* Hinnanguliselt ütleks, et püüdsime täna oma vahel rohkem suhelda ja koostööd teha
 
 Päeva suurim saavutus/ebaõnnestumine - 
 
