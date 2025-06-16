@@ -237,7 +237,15 @@ Päeva suurim saavutus - saime Sveni abita palju API ühendusi tehtud
 # 16.06
 
 ## Päeva plaan
-- 
+- Vastuste salvestamine
+- Vatsuste kuvamine
+- Vastuste hindamine
+- Admini leht korda
+- tiimi tabel, tiimi vastuse tabel, test attempt - vastuste kuvamine
+- Küsimuste lisamine
+- Piltide ja videote salvestamine
+- Edetabel
+
 
 ## Mis sai tehtud?
 - 
