@@ -48,7 +48,7 @@ Lisaks sellele suhtlesin päeva jooksul ka klientidega ja sain teada, et projekt
 
 Aeg liigub väga kiiresti ja hetkel on tunne, et teha on veel tohutult palju, aga tähtaeg läheneb hirmsa hooga.
 
-##13.06
+## 13.06
 
 Päev algas traditsiooniliselt hommikuse koosolekuga, kus jagasin esialgsed ülesanded ja arutasime ühiselt, mida veel oleks vaja ära teha. Hommikul olin ka kontaktis klientidega – leppisime kokku teisipäevase kohtumise aja ja koha.
 
@@ -62,3 +62,14 @@ Peale lõunat asusin ühendama StudentContactFormi andmebaasiga. Ühendus õnnes
 Päeva jooksul toimus ka mitu lühikest arutelu, kus jagasime teadmisi ja hoidsime end üksteise tegemistega kursis. Kokkuvõttes õppisin täna kõige rohkem fetch-ühenduste kohta ja tutvusin ka backendiga, et mõista paremini kuidas see ühendamine siiski töötab.
 
 Võrreldes eilsega tunnen, et asjad hakkavad vaikselt paika loksuma. Iga päevaga kogun uusi teadmisi, ja see tunne, et õpin pidevalt midagi juurde, on tõeliselt motiveeriv ja innustav.
+
+
+## 16.06
+
+Ma ütleks uus nädal algas konarlikult. Hommikut alustasime koosolekuga, kus panin paika asjad, mida tahtsin täna kindlasti valmis jõuda, et homme kliendiga kohtumisele minnes oleks ka midagi terviklikku ette näidata. Jagasin igale tiimiliikmele ülesanded kätte ja asusin ise taaskord võitlema küsimuste koostamise lehe fetchiga. Olles selle nagu peaaegu korda saanud, tuli mingi segane erroriga, andsin selle edasi Triinule, kes koos Svenniga avastas, et viga võib olla andmebaasis ja backendis hoopiski.
+
+Ühesõnaga hetkel on seis selline, et frontendid on meil kõigil lehtedel olemas ja mingissugused fetchi ühendused ka, millest osad ei tee koostööd ning osasid ei saa backendi puudumise tõttu katsetada. Ka täna tegin listi kõikidest backendi puudustest, mis tuleb kiiremas korras ära lahendada, et me saaksime edasi tegutseda. Päeva jooksul panin endale jooksvalt kirja ka töid mida on meil vaja veel teha ning üritasin kõigile mingeid ülesandeid välja mõelda, et keegi ei istuks niisama. Vahetasime ka ülesandeid kui keegi väga kokku jooksis, et suurendada õnnestumise protsenti. 
+
+Kliendiga suhtlusest nii palju, et saatsin neile kliendi hindamisjuhise ning loodan, et olenematta sellest, et me arvadavasti ei saa projekti õigeks ajaks valmis annavad nad meile hea tagasisideme. Lisaks töötasin ma täna ka testi sooritaja kontaktandmete lehe ühenduse kallal. Kas see ka töötab, seda ma ei tea kuna endpoint sellel veel puudub. Päeva lõpus lõin ka uue vahelehe edetabeli jaoks, mille kallal on töö veel poolik. 
+
+Tänast õppetundi on veidi keeruline leida, sest me oleme mitmendat päeva juba samade probleemidega ja rohkem leiame uusi puudusi kui jõuame asju valmis teha. Aga me proovime hoida positiivset meelt ja lõpuni pingutada ning võimalikult palju valmis jõuda. 
