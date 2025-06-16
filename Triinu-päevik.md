@@ -96,3 +96,11 @@ Tööharjumused ja nende muutumine:
 Peale eilset shokki ja seda hirmu, mis tänase ees oli peab tõdema, et tegelikult vist ei olnud nii hull olukord kui eilsest kõlama jäi ning äkki me saame isegi hakkama. Olgu see õige või mitte, aga mulle praegune tööjaotuse süsteem sobib, kus saab Merili käest küsida mida teha on vaja ja ei pea ise suutma kõike korraga mõelda ja jälgida. Ma olen enda korda saadud ühenduste üle tegelikult ka väga väga uhke, kuigi osa minust kardab uhke olla või loota vms, sest viimane kord, kui mul tekkis tunne, et ma saan asjast aru ja midagi vist oskan siis läks kõik hoopis aiataha. Loodetavasti seekord mitte. 
 
 ----------------------------------------------------------------------------------------------------------------------------
+## ESMASPÄEV 16.06.2025 -- Frustreerivad errorid
+
+Ma veetsin täna suht terve päeva proovides fixida erroreid, mis ei tahtnud üldse laheneda ja suurem osa neist lõpuks jäidki homsesse lõpetada. Seega on nüüd vaja nendega homme jätkata. Osadega oli probleem backendis, aga mõnedega võib vabalt olla, et ma olen sama koodijuppi liiga palju järjest jõllitanud, et sealt enam mingeid vigu üles leida. Homme värskema peaga äkki leian paremini üles seega täna las nad siis naudivad oma esialgset võitu. 
+Tunda on iga päevaga rohkem väsimust, vaikselt tekib arusaam, et teha on rohkem, kui on antud aega. Aga ega amps on ka suur ja kui päris kõike tehtud ei jõua siis ei ole vast ka väga hullu sellest.
+Ma olen jätkuvalt see, kellele antakse kõik errorid, millest teised üle ei saa, et ma saaks siis ka enne proovida kui on vaja Svenilt või kelleltki abi küsida. Päris mitmetega saan ma hakkama ka, aga mõni on ikka täitsa üle jõu. 
+Väsimus on suur ja kui päev otsa frustreerivate erroritega tegeleda, mis ei taha laheneda, siis motivatsioon ei taha kuidagi püsida, aga eks ma siis kinnitan endale, et üle poole on tehtud ja tegelikult ma olen tubli ja see on okei, kui mõned asjad üle jõu on, ikkagi esimene aasta alles seljataga. 
+
+----------------------------------------------------------------------------------------------------------------------------
