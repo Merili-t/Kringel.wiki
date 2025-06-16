@@ -238,7 +238,7 @@ Päeva suurim saavutus - saime Sveni abita palju API ühendusi tehtud
 
 ## Päeva plaan
 - Vastuste salvestamine
-- Vatsuste kuvamine
+- Vastuste kuvamine
 - Vastuste hindamine
 - Admini leht korda
 - tiimi tabel, tiimi vastuse tabel, test attempt - vastuste kuvamine
@@ -248,24 +248,31 @@ Päeva suurim saavutus - saime Sveni abita palju API ühendusi tehtud
 
 
 ## Mis sai tehtud?
-- 
-Tegemata jäid: 
+- Admini leht enam vähem korras
+- Kalkulaatori keyboardid on iframe üle viidud ja töötavad juhendis ja testi lahendamisel
+- frontend pool enam vähem olemas vastuste kuvamisel ja hindamisel, aga ei tea kas töötab
+- edetabeli fronend olemas
+- küsimuste lisamine peaaegu korras
+
+Tegemata jäid: vastuste salvestamine backend puudu, vastuste kuvamise backend puudulik, vastuste hindamine puudulik
 
 ## Koostöö
-* 
+* Suhtleme, arutame, oleme koos frustreeritud
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim ebaõnnestumine - API ühendused ei taha meiega koostööd teha, suur testCreation.js fail ei tee koostööd
+Päeva suurim saavutus - küsimuste loomise mitte töötamise probleemi leidsime üles kolm päeva hiljem - probleem backendiga
 
 ## Suhtlus kliendiga
-* 
+* Saatsime ära neile hindamisjuhise ja kinnitasime homset kohtumist
 
 ## Rollidest
-* 
+* rollides muutusid ei olnud
 
 ## Meeskonna tööharjumuste analüüs
+* Kõik käime endist viisi kohal õigeaegselt ning täidame oma ülesanded
 
 ### Homme
-*
+* saada korda API ühendused ja backend pool
 
 ***
 
