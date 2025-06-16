@@ -64,3 +64,12 @@ Tänane õppetund:
 Täna ma esialgu üritasin arusaada kuidas meil nüüd parandatud backend töötab ja kuidas andmebaasi ühendused toimivad. Katsusin ka pikalt Testi koostamises panna tööle küsimuse lisamise nupp - see võttis mul kohutavalt kaua aega, kuna teiste arvutites see "Lisa" nupp töötas, aga mul mitte ja ma otsisin seda errorit väga kaua. Lõpuks tuli välja, et minu arvuti nõudis, et siin: <script type="module" src="../script/testCreation.js"></script> oleks kirjas scripti type, muidu skript tööle ei läinud. Kui Lisa nupp sai korda ei saanud ma oma arvutis testida kas "Lisa" ja "Lisa küsimus" töötavad, kuna mul ei olnud enda arvutis mingil põhjusel access lubatud ja seda miks ma välja ei nuputanud. Palusin Triinul enda nuppe testida, aga kuna tal oli ka omi asju vaja teha, võttis testimine oma aja. Päeva lõpus tegin ka veel stiili ühtlustamist natuke.
 
 Täna õppisin, et kui skripti fail on moodul, siis peab kindlasti skriptile viitamisel lisama skripti tüübi.
+
+# Esmaspäev 16.06
+Täna oli selline tunne, et ma ei teinud väga midagi, kuna ükski mu ülesanne ei saanud täielikult valmis. Tekkis igasugu probleeme API ühendustega, millest ma tegelikult üldse aru ei saa, kuna koolis pole me seda otseselt õppinud ja mul endal pole olnud aega, et see endale rahulikult selgeks teha. Päeva alguses tegin ka stiililised parandused kõik testis vaates, mis hiljem läks mingite commitide käigus kaotsi - tekitas minus frustatsiooni, sest pidin sama asja uuesti tegema.
+
+Täna õppisin, et backendi ja frontendi ühendamine ei ole tegelikult üldse nii lihtne kui paistab. Samuti sain aru kui mahukas see projekt tegelikult on, et kui vahepeal tekkis juba tunne, et asi on peaaegu valmis tuli välja, et palju on veel ees. 
+
+Homme katsun asja rahulikumalt võtta ja rohkem keskenduda, et saaks paremini aru API ühendustest ja muudest erroritest, mis mul töökäigus tekivad. Ei anna alla kui asjad ei tööta :)
+
+Endale on ka vahel vaja meelde tuletada, et see on alles mu esimese kursuse lõpp ja see on okei kui kõik esimese korraga tööle ei lähe ja ma asjadest aru ei saa. Kogu selle protsess eesmärk ongi õppimise ja kogemuse saamine.
