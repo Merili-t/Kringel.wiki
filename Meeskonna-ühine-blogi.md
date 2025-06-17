@@ -279,10 +279,16 @@ Päeva suurim saavutus - küsimuste loomise mitte töötamise probleemi leidsime
 # 17.06
 
 ## Päeva plaan
-- 
+- Piltide ja videote salvestamine
+- Testi koostamine korda
+- Vastuste esitamine
+- Õpilase kontaktide leht ühendus backendiga
+- Student guide leht üle vaadata, ühendused üle vaadata
+- Vastuste kuvamine õpetaja vaates
 
 ## Mis sai tehtud?
 - 
+
 Tegemata jäid: 
 
 ## Koostöö
