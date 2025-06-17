@@ -28,3 +28,9 @@ Tänane päev oli parem kui eilne, saime API ühendustega tegeleda rohkem ning p
 
 # 16.06
 Plaanis oli tegeleda fetchide integreerimisega ja saada valmis testi koostamise funktsionaalsus, kuid paljut ei jõudnud lõpule viia. Tunne nagu kõik oleks poolik ja ei saagi tehtud midagi. Ütleksin, et kogu tiim on suht kurnatud, eriti oleme mahajäänud oma backendi osaga. Tegelesin täna testi lahendamise osa korda tegemisega nii palju kui oli võimalik ilma backend osata (kõiki vastustevariantide kuvamist veel pole olemas). Tõstsin ümber keemia klaviatuuri samuti iframei peale üle ja panin juhendi lehele koos kalkulaatoriga üles. Avastasin, et joonistega pole kõige parem iframei kasutada, sest need võivad katki minna. Üldiselt esines täna palju erroreid ja testandmete tekitamisele kulus ka natukene aega. Meil on veel ees mahukas töö ja endiselt tunnen, et teen liiga vähe päevas ära. 
+
+# 17.06 
+TO-DO:
+- oneAnswers.js vaja teha, et kuvaks vastuseid mis andmebaasis olemas. 
+- kalkulaatori mini fixid
+- suur asi kalkulaatori fetchid
