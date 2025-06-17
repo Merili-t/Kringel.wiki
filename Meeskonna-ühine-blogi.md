@@ -288,25 +288,34 @@ Päeva suurim saavutus - küsimuste loomise mitte töötamise probleemi leidsime
 - Vastuste kuvamine õpetaja vaates
 
 ## Mis sai tehtud?
+- Testi vastuste kuvamine õpetaja vaates
+- Meeskonna registreerimine töötab - kontaktide leht
+- Lahendaja juhend töötab õigesti
+- Testi koostamisel saab küsimusi lisada ja salvestada, aga neid ei saa õigesti kätte
 - 
 
-Tegemata jäid: 
+Tegemata jäid: piltide ja videote salvestamine on pooleli, vastuste esitamine on katki, 
 
 ## Koostöö
-* 
+* Vahetasime omavahel vahepeal ülesandeid, et saaks värske peaga uue asja kallal töötada ja aidata tiimikaaslast
+* Koostöö tundub olevat paranemas
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim saavutus - küsimuste koostamine on peaaegu korras!!
+
+Päeva suurim ebaõnnestumine - kui ühe asja sai korda, siis vanadel lehtedel tulid uuesti errorid, mis me kunagi juba ära lahendasime
 
 ## Suhtlus kliendiga
-* 
+* Kohtumine kell 15:20
 
 ## Rollidest
-* 
+* Kõik püsisid enda rollis
 
 ## Meeskonna tööharjumuste analüüs
+* Tundub, et me suhtlus on paranemas, lahendame koos erroreid ja aitame üksteist
+* Muud enam väga ei oska öelda
 
 ### Homme
-*
+* Teha vastavalt kliendi tagasisidemele muudatusi ja parandusi
 
 ***
 
