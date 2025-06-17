@@ -245,6 +245,7 @@ Päeva suurim saavutus - saime Sveni abita palju API ühendusi tehtud
 - Küsimuste lisamine
 - Piltide ja videote salvestamine
 - Edetabel
+- Leht kuskile mujale ka üles, et see oleks kättesaadav
 
 
 ## Mis sai tehtud?
