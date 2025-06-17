@@ -73,3 +73,8 @@ Täna õppisin, et backendi ja frontendi ühendamine ei ole tegelikult üldse ni
 Homme katsun asja rahulikumalt võtta ja rohkem keskenduda, et saaks paremini aru API ühendustest ja muudest erroritest, mis mul töökäigus tekivad. Ei anna alla kui asjad ei tööta :)
 
 Endale on ka vahel vaja meelde tuletada, et see on alles mu esimese kursuse lõpp ja see on okei kui kõik esimese korraga tööle ei lähe ja ma asjadest aru ei saa. Kogu selle protsess eesmärk ongi õppimise ja kogemuse saamine.
+
+Teisipäev 17.06
+Täna oli parem töötada. Ma sain oma ülesannetega palju paremini hakkama ja sain erroreid parandatud. Parandasin ära Õpilaste juhendi, mis neile kuvatakse enne testi lahendamise alustamist. Seal oli viga testi aegadega - nimelt andmebaasis oli nt, et test on avatud kella 10:35-st, kuid seal lehel oli, et see on avatud kella 13:35-st. Viga tulenes sellest, et studentGuide.js-is lisas testi avamise ajale lokaalse ajavööndi juurde. Selle parandamiseks muutsin veidi testi detailides aja salvestamise formaati. Tegin ka väikseid stiili parandusi. Lisasin ka allTest vaatele tänase kuupäeva kuvamise. Testisin ka veidi testi lahendamise toimumist, aga seal oli back-end erroreid, mida ma ise ei oska parandada.
+
+Täna tekkis pidevalt igasugu erroreid ja kui ma midagi lahendasin, siis läks varem.
