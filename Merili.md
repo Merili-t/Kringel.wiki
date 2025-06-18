@@ -9,6 +9,7 @@ See võib hõlmata:
 - ...
 
 ## 09.06
+
 Nagu esimesel päeval ikka, oli alguses parajalt segadust. Olime enesekindlad ja arvasime, et suudame olemasoleva vanilla JavaScripti, HTML-i ja CSS-i kiiresti Reactile ümber tõsta – mõtlesime, et viie minutiga on asi selge. Tegelikkus osutus siiski keerulisemaks: paari tunni möödudes saime aru, et Reacti käima panemine ja sellega kohanemine kulutab rohkem aega ja energiat, kui meil hetkel võimalik panustada. Seetõttu otsustasime jätkata olemasoleva tehnoloogiaga ja keskenduda sisulisele tööle. Lisaks installis igaüks endale arvutisse Dockeri, mis võttis küll veidi aega aga sain hakkama ka sellega lõpuks.
 
 Õnneks liitus meiega Sven, kes hakkas koos Lisette ja Triinuga kohe Backendi arendama. See võimaldas ülejäänud tiimil keskenduda Frontendile. Esimesi edusamme saime ka kirja panna: õnnestus erinevad lehed omavahel ühendada ning sisse logimise funktsionaalsus hakkas tööle.
@@ -73,3 +74,31 @@ Ma ütleks uus nädal algas konarlikult. Hommikut alustasime koosolekuga, kus pa
 Kliendiga suhtlusest nii palju, et saatsin neile kliendi hindamisjuhise ning loodan, et olenematta sellest, et me arvadavasti ei saa projekti õigeks ajaks valmis annavad nad meile hea tagasisideme. Lisaks töötasin ma täna ka testi sooritaja kontaktandmete lehe ühenduse kallal. Kas see ka töötab, seda ma ei tea kuna endpoint sellel veel puudub. Päeva lõpus lõin ka uue vahelehe edetabeli jaoks, mille kallal on töö veel poolik. 
 
 Tänast õppetundi on veidi keeruline leida, sest me oleme mitmendat päeva juba samade probleemidega ja rohkem leiame uusi puudusi kui jõuame asju valmis teha. Aga me proovime hoida positiivset meelt ja lõpuni pingutada ning võimalikult palju valmis jõuda. 
+
+
+## 17.06
+
+Koosolekul seadsin eesmärgiks, et kliendikohtumise ajaks peaks võimalikult palju lehti olema vähemalt osaliselt töökorras ja omavahel ühendatud. Nii saab klientidele esitleda visiooni, milline töötav leht välja võiks näha ning kuidas see peaks toimima.
+
+Arutasime ka jooksvad probleemid ja vead, mis erinevatel lehtedel on tekkinud või mida pole veel suudetud lahendada. Selle põhjal täiendasin oma to-do listi vajalike paranduste ja ülesannetega.
+
+Päeva jooksul keskendusin peamiselt kontaktandmete lehe parandamisele ning proovisin luua ka testi koostamise eelvaatelehte. Sain valmis nii andmebaasi ühenduse kui ka esmase disaini, kuid hetkel ei ole see veel testi koostamise funktsiooniga seotud ja disain vajab veel lihvimist.
+
+Enne kohtumist kliendiga käisin järjest kõik olemasolevad lehed üle ning parandasin silma jäänud väiksemad disainivead. Täna sain esimest korda täiesti iseseisvalt fetch-päringu tehtud – see oli minu jaoks suur samm edasi. On tunduvalt parem tunne, kui ei pea iga päev oma katki läinud koodi Triinule saatma.
+
+Kella kolmeks toimus kliendikohtumine, kus näitasin olemasolevaid lehti ja selgitasin, mis on veel puudu ning kuidas erinevad osad toimivad. Rääkisin ausalt, et kogu projekti me esialgsel kujul valmis ei jõua. Kliendi tagasiside oli siiski positiivne – neile meeldis väga disain ning ka mitmed tehnilised lahendused, näiteks testi koostamise loogika.
+
+Tuli välja ka puudusi, nagu vastuste allalaadimise võimaluse puudumine ning mõningad pisivead disainis ja funktsionaalsuses, aga üldiselt oli kohtumine edukas. Klient ei tundunud liialt pettunud, et projekt pole lõpuni valmis.
+
+Lisaks arutasime lühidalt ka seda, et Sven otsib praktikakohta, ning Teadusköök avaldas huvi, et Sven võiks lehe lõpuni viimistleda praktika raames. Hetkel jäi kokkulepe, et praktikaperioodi lõpus edastan neile Svenni kontaktid ja vaatame, mis edasi saab.
+
+
+## 18.06
+
+Pärast tavapärast hommikust koosolekut alustasin log out nuppude parandamisega igal lehel – muutsin need väiksemaks ja paigutasin loogilisematesse kohtadesse. Seejärel keskendusin lehele, kus kuvatakse ühe tiimi vastused ükshaaval ning kus vastuseid on võimalik kontrollida.
+
+Selle lehe tööle saamine oli kindlasti päeva suurim õnnestumine – fetch-päringute lisamine ja vastuste korrektne kuvamine sujus ootamatult kiiresti. Soovisin sinna ka lisada võimaluse muuta vastustele antud punkte, kuid kahjuks ei õnnestunud mul seda funktsiooni tööle saada, mis oli päeva suurimaks ebaõnnestumiseks.
+
+Kuna täna oli viimane täispikk päev koodi kirjutades, siis ei jäänud ma ühe probleemi taha liiga kauaks kinni. Liikusin edasi admin-lehele, kus tegin mõned väiksemad parandused ja kontrollisin, et kõik funktsioonid töötaksid ootuspäraselt. Proovisin tööle panna ka testi kustutamise nuppu kõigi testide lehel, kuid ka see jäi kahjuks pooleli.
+
+Lisaks alustasin README.md faili koostamist ning lõin esimesed slaidid esitluse jaoks. Suhtlesin ka klientidega, paludes neil saata oma hinnang ja tagasiside tehtule, et seda saaksin hiljem kaitsmisel kasutada. 
