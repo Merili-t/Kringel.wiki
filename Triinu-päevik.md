@@ -104,15 +104,14 @@ Ma olen jätkuvalt see, kellele antakse kõik errorid, millest teised üle ei sa
 Väsimus on suur ja kui päev otsa frustreerivate erroritega tegeleda, mis ei taha laheneda, siis motivatsioon ei taha kuidagi püsida, aga eks ma siis kinnitan endale, et üle poole on tehtud ja tegelikult ma olen tubli ja see on okei, kui mõned asjad üle jõu on, ikkagi esimene aasta alles seljataga. 
 
 ----------------------------------------------------------------------------------------------------------------------------
-
 ## TEISIPÄEV 17.06.2025 -- midagi hakkab looma?
 
 Täna oli suuresti veel lahendamata erroritega kaklemise päev, mis oli frustreeriv, masendav, aga iga lahendatud jamaga läks järjest kergemaks. Ma olen aru saanud, et kui Sven on backend ja teised frontend, siis mina olen mingil määral hetkel nagu seal vahepeal ehk siis kui on viga, millest teised lahti ei saa, siis antakse see kõigepealt mulle ja mina siis teen selgeks, mis probleemiga tegu on ning vastavalt kas parandan ära või pöördun siis Sveni poole kui ise ikka kuidagi hakkama ei saa. Iga kord, kui saan hakkama on aga nii hea tunne. 
 See frustreeriv megafail, millega olime 3-4 päeva suurt tööd ja vaeva näinud sai nüüd minu ja Sveni koostöös ka lõpuks andmebaasiga ühendusse ja korda. See on minu jaoks väga suur asi!
 Ka kliendiga oli täna kohtumine, aga kuna mul oli parima sõbra lõpetamine just sel ajal siis mina sinna kohale ei jõudnud, kuulsin pärast teistelt. Üldjoontes neile visuaalselt meeldis ja sai veel mingeid asju arutatud, prioritiseeritud jne.
 Kuna lõpp hakkab vaikselt paistma ja ainult mõned päevad on veel jäänud pingutada siis see aitab motivatsiooni hoida ja n-ö lõpuspurti teha, kuigi tunnen, et täna olen ikkagi juba üsna kurnatud ja ka tavalisest rohkem väikeste asjade poolt ärritatav. Aga elan veel ja pean vastu! Ikkagi juba lõpusirgel ja to-do list muutub vaikselt, aga visalt iga päevaga hoomatavamaks.
-----------------------------------------------------------------------------------------------------------------------------
 
+----------------------------------------------------------------------------------------------------------------------------
 ## KOLMAPÄEV 18.06.2025 -- edusammud
 
 Täna sai põhiliselt juba tegeleda olemasolevate asjade parandamise või isegi parendamisega, ehk vaikselt hakkab looma. Esmalt ma muidugi veetsin mitu tundi, et saada tööle vastuste esitamise andmebaasiühendus, mis lõpuks ka enam-vähem korda sai, peale nii frontend kui backend vigade lahendamist. Mõned failid venivad meil nii pikaks, et raske on midagi üles leida ja parandada ja peavalu on lihtne tulema, eriti kui mulle antigi parandada see vastuste esitamise fail, mille olid teised segamini koostanud ja minul siis nüüd oli vaja asjad üles leida ja korraldada. Paaril hetkel küsisin Svenilt nõu ja oli ka asju, mis temal oli vaja backendis parandada, aga tööle ta sai! 
