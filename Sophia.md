@@ -34,3 +34,4 @@ TO-DO:
 - oneAnswers.js vaja teha, et kuvaks vastuseid mis andmebaasis olemas. 
 - kalkulaatori mini fixid
 - suur asi kalkulaatori fetchid
+Täna tegelisime endiselt ühendustega, vahetasime omavahel natuke koodijuppe, et üks inimene ei jääks kinni ühe koodi taha. Algul oli vaja natuke rohkem süveneda teise inimese koodi, aga see töötab meil päris hästi ja oleme saanud erroreid niimoodi lahendatud. Tegelesin peamiselt testi vastuste kuvamisega, millel testi kuvamise ja testile vastanud tiimide listi kuvamise sain tööle kuid ühe tiimi vastuse kuvamist veel ei saanud. Tundsin, et saan natuke rohkem nendest ühendustest aru, eriti kui suutsin tuvastada, et üks route oli meil puudu. Siiski olen ajahädas nagu me kogu tiimiga ka tunneme end.
