@@ -30,10 +30,11 @@ Tänane päev oli parem kui eilne, saime API ühendustega tegeleda rohkem ning p
 Plaanis oli tegeleda fetchide integreerimisega ja saada valmis testi koostamise funktsionaalsus, kuid paljut ei jõudnud lõpule viia. Tunne nagu kõik oleks poolik ja ei saagi tehtud midagi. Ütleksin, et kogu tiim on suht kurnatud, eriti oleme mahajäänud oma backendi osaga. Tegelesin täna testi lahendamise osa korda tegemisega nii palju kui oli võimalik ilma backend osata (kõiki vastustevariantide kuvamist veel pole olemas). Tõstsin ümber keemia klaviatuuri samuti iframei peale üle ja panin juhendi lehele koos kalkulaatoriga üles. Avastasin, et joonistega pole kõige parem iframei kasutada, sest need võivad katki minna. Üldiselt esines täna palju erroreid ja testandmete tekitamisele kulus ka natukene aega. Meil on veel ees mahukas töö ja endiselt tunnen, et teen liiga vähe päevas ära. 
 
 # 17.06 
-TO-DO:
-- oneAnswers.js vaja teha, et kuvaks vastuseid mis andmebaasis olemas. 
-- kalkulaatori mini fixid
-- suur asi kalkulaatori fetchid
-Täna tegelisime endiselt ühendustega, vahetasime omavahel natuke koodijuppe, et üks inimene ei jääks kinni ühe koodi taha. Algul oli vaja natuke rohkem süveneda teise inimese koodi, aga see töötab meil päris hästi ja oleme saanud erroreid niimoodi lahendatud. Tegelesin peamiselt testi vastuste kuvamisega, millel testi kuvamise ja testile vastanud tiimide listi kuvamise sain tööle kuid ühe tiimi vastuse kuvamist veel ei saanud. Tundsin, et saan natuke rohkem nendest ühendustest aru, eriti kui suutsin tuvastada, et üks route oli meil puudu. Siiski olen ajahädas nagu me kogu tiimiga ka tunneme end.
+Täna tegelesime endiselt ühendustega, vahetasime omavahel natuke koodijuppe, et üks inimene ei jääks kinni ühe koodi taha. Algul oli vaja natuke rohkem süveneda teise inimese koodi, aga see töötab meil päris hästi ja oleme saanud erroreid niimoodi lahendatud. Tegelesin peamiselt testi vastuste kuvamisega, millel testi kuvamise ja testile vastanud tiimide listi kuvamise sain tööle kuid ühe tiimi vastuse kuvamist veel ei saanud. Tundsin, et saan natuke rohkem nendest ühendustest aru, eriti kui suutsin tuvastada, et üks route oli meil puudu. Siiski olen ajahädas nagu me kogu tiimiga ka tunneme end.
 
 # 18.06
+Täna läks päris kiireks, aga paljusid asju saime ikkagi tehtud. Suurem saavutus endal tunnen, et oli testi koostamisel küsimuse salvestamisel õige vastusetüübi salvestamisega andmebaasi. Samuti sain parandatud testi lahendamisel, et kuvaks ainult aktiivse testi küsimusi ja blokke. Üldiselt oleme leppinud sellega, et ei jõuagi kõigega valmis ja see on okei.  Üldiselt ikka täna neid asju õnnestus rohkem kui varasematel päevadel, mis oli päris värskendav. 
+
+TO-DO:
+- kalkulaatori fetchid
+- lisa keemia kuvamine fetch ka
