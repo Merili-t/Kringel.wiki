@@ -306,6 +306,7 @@ Päeva suurim ebaõnnestumine - kui ühe asja sai korda, siis vanadel lehtedel t
 
 ## Suhtlus kliendiga
 * Kohtumine kell 15:20
+* Klient soovis, et lisaksime juurde testi lahendamisele popupi meeldetuletamaks kui on veel 5 minutit jäänud aega lahendada.
 
 ## Rollidest
 * Kõik püsisid enda rollis
@@ -322,7 +323,11 @@ Päeva suurim ebaõnnestumine - kui ühe asja sai korda, siis vanadel lehtedel t
 # 18.06
 
 ## Päeva plaan
-- 
+- Kõik lehed tööle
+- vastuste kuvamine korda saada
+- vastuste esitamine korda
+- piltide ja videote üleslaadimine korda
+- uus plokk nupp korda
 
 ## Mis sai tehtud?
 - 
