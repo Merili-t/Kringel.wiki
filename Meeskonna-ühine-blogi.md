@@ -370,11 +370,15 @@ Päeva suurim saavutus - Mingid vastused salvestuvad testi lahendamisel
 ## Mis sai tehtud?
 - Testi koostamisel on uue ploki lisamine korras
 - Eelvaate leht töötab korrektselt
+- Testi lahendamisel kuvab nüüd keemia kalkulaatorit
+- Saime lõpuks korda testi koostamisel uue ploki lisamise
+- Korda sai ka maatriksite backend
 
-Tegemata jäid: 
+Tegemata jäid: testi lahendamise leht ei tööta ikkagi korrektselt, sisestatud andmed ei salvestu andmebaasi
 
 ## Koostöö
-* 
+* Koostöö oli hea nagu ikka
+* Tegime väikse koosoleku, kus analüüsisime enda tehtud tööd ja kuidas meil praktika läks - lühidalt öeldes me rakendust täiesti valmis ei saanud, aga tänu Svenile suuresti ta ikkagi töötab ning oleme tulemusega rahul. Me õppisime väga palju uusi asju, nt API ühendused. 
 
 Päeva suurim saavutus - Uue ploki lisamine töötab lõpuks korrektselt
 
@@ -386,9 +390,10 @@ Päeva suurim saavutus - Uue ploki lisamine töötab lõpuks korrektselt
 * Triinu rolliks on ka parandada errorid, millega teised hakkama ei saa
 
 ## Meeskonna tööharjumuste analüüs
+* Täna harjumused ei muutunud. Kõik tegime endiselt oma ülesandeid ja palusime abi kui ei saanud millegagi hakkama.
 
 ### Homme
-*
+* Kaitseme oma tööd edukalt :)
 
 ***
 
