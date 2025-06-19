@@ -1,10 +1,14 @@
-Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise,.. koos mõttega, mida ta sellest õppis (vt eespool Kolbi mudelit). See võib hõlmata:
+# Kokkuvõttev postitus
 
-- arenduse osa (tehnilisi oskusi, ...)
-- meeskonnas toimetamist (koostööd, arutelusid, otsuseid, ...)
-- rolle (enda rolliga toimetulek, rollis püsimist, ...)
-- kliendisuhtlust
-- enda ja/või meeskonna tööharjumusi ja nende muutumist
+Tunnen, et olen väga palju õppinud selle suvepraktika projekti käigus ja ka palju lähedasemaks saanud oma tiimikaaslastega. Alguses oli kõik üsna segane ja ülekoormav. Kaks nädalat tagasi polnud mul aimugi veel, mis meid ees ootab ja kuidas sellega hakkama saame.
+
+Minu jaoks oli kõige olulisem sündmus, kui saime 12.juunil ühe IT spetsialisti käest väga ausat ja kriitilist, ent vajalikku tagasisidet. Tol hetkel tundus, et oleme omadega täiesti tupikus - justkui olekski projektiga lõpp ja me valmis seda ei jõua. Meil oli päris palju valesti tehtud, ning ei olekski ise kohe seda märganud. Ometi suutsime võtta hetke, et olukord läbi mõelda ja otsustada, kuidas me siit edasi liigume. Hoolimata sellest tagasilöögist ja ka ühe tiimiliikme lahkumisest, jõudsime projektiga päris kaugele, isegi kui see päris valmis ei saanud. 
+
+Ma õppisin kui oluline on teiste inimestega suhelda ja koostööd teha. Väga oluline on jooksvalt suhelda ja teavitada teisi, mida hetkel teed või millises failis oled, mis veel pooleli jne. Nii saab vältida igasuguseid konflikte, näiteks giti commit konflikte ja tagada, et kõik mõistaksid ühiselt ettenähtud plaani ja lõpptulemust (väga oluline arusaamatuste ja lisatöö vältimiseks). 
+
+Teiseks õppisin paremini ajaplaneerimisoskust, kuidas paremini struktureerida töö ülesandeid, et jõuaks õigeks ajaks valmis. Tiimitöö nõudis seda tihti, et teised ei jääks ootama. 
+
+Viimasena õppisin, et ükskõik kui rumal mõni küsimus võib tunduda - tasub seda alati küsida. See peaks olema tegelikult iseenesestmõistetav, aga kuidagi pole  ma veel ise alati julgenud seda teha. Praktika jooksul sain aru, et alati ei pea kõike üksi välja nuputama :)
 
 # 09.06
 Esimene päev oli natuke segadust tekitav ja raske. Klassis oli jutusumina keskel aeg-ajalt raske keskenduda, aga see on ilmselt harjumise asi. Esimene osa päevast kulus asjade ülesseadistamisele, näiteks laadisime alla Dockeri ja tegime sellega tutvust. Me polnud seda varem kasutanud, mis tekitas natuke segadust, aga pärast saime enamvähem ühendatud. Tegelesin teise osa päevast frontend failide ümbertõstmisega ja koodi parandamisega. Leidsin matemaatilise kalkulaatori osas ühe mooduli, mille abil saaks muuta arvutamise loogikat koodis turvalisemaks ning loodetavasti saan homme selle ümber tehtud.
@@ -35,6 +39,5 @@ Täna tegelesime endiselt ühendustega, vahetasime omavahel natuke koodijuppe, e
 # 18.06
 Täna läks päris kiireks, aga paljusid asju saime ikkagi tehtud. Suurem saavutus endal tunnen, et oli testi koostamisel küsimuse salvestamisel õige vastusetüübi salvestamisega andmebaasi. Samuti sain parandatud testi lahendamisel, et kuvaks ainult aktiivse testi küsimusi ja blokke. Üldiselt oleme leppinud sellega, et ei jõuagi kõigega valmis ja see on okei.  Üldiselt ikka täna neid asju õnnestus rohkem kui varasematel päevadel, mis oli päris värskendav. 
 
-TO-DO:
-- kalkulaatori fetchid
-- lisa keemia kuvamine fetch ka
+# 19.06
+Hakkasime täna otsi kokku tõmbama, panime plaani paika, mida me veel täna kindlalt valmis teeme ja seda, mida ei jõua panime "blacklisti" kirja, et see kliendile edastada (klient soovis seda edasiseks arenduseks). Üritasin täna võimalikult palju asju tööle saada ja näiteks sain korda testi lahendamisel kalkulaatorite kuvamise lõpuks ja veel on plaanis saada valmis ka üks/mitu õige(t) küsimuste kuvamise samuti. Samuti sai korda preview ja ühe testi plokkide/küsimuste filtreerimine. Nurjumisesks pean seda, et kõiki vastusevariante testi lahendamisel kuvama panna ei jõua (keemia ahelad, joonistamine).
