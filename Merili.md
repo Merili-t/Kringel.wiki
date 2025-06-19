@@ -19,17 +19,6 @@ Kui keegi tiimist kadus või ei suhtlenud, mõjutas see kõigi teiste tööd. Sa
 Tiimijuhina sain aru, et edukas juhtimine ei tähenda kõike ise teha, vaid suunata teisi, leida neile sobivad ülesanded ja hoida meeleolu positiivsena ka keerulistes olukordades. See aitas mul areneda mitte ainult arendajana, vaid ka inimesena.
 
 
-
-Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise,..
-koos mõttega, mida ta sellest õppis (vt eespool Kolbi mudelit).
-See võib hõlmata:
-- arenduse osa (tehnilisi oskusi, ...)
-- meeskonnas toimetamist (koostööd, arutelusid, otsuseid, ...)
-- rolle (enda rolliga toimetulek, rollis püsimist, ...)
-- kliendisuhtlust 
-- enda ja/või meeskonna tööharjumusi ja nende muutumist
-- ...
-
 ## 09.06
 
 Nagu esimesel päeval ikka, oli alguses parajalt segadust. Olime enesekindlad ja arvasime, et suudame olemasoleva vanilla JavaScripti, HTML-i ja CSS-i kiiresti Reactile ümber tõsta – mõtlesime, et viie minutiga on asi selge. Tegelikkus osutus siiski keerulisemaks: paari tunni möödudes saime aru, et Reacti käima panemine ja sellega kohanemine kulutab rohkem aega ja energiat, kui meil hetkel võimalik panustada. Seetõttu otsustasime jätkata olemasoleva tehnoloogiaga ja keskenduda sisulisele tööle. Lisaks installis igaüks endale arvutisse Dockeri, mis võttis küll veidi aega aga sain hakkama ka sellega lõpuks.
