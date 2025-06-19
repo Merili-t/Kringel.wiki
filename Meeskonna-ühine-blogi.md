@@ -1,18 +1,8 @@
-- mis on tänaseks planeeritud (hiljemalt hommikul peale standup-i, parem eelmisel päeval - millised on homsed plaanid)
-- ülevaade tehtust + kas plaan õnnetus täita, mis takistas täitmist, ..
-- tähtsamad arutelud, mis päeva jooksul toimusid ja tähtsamad otsused, mis tehti
-- suhtlus kliendiga (kui toimus) ja kliendi tagasiside
-- kogu meeskonna kohta vähemalt üks hea või halb märkimist vääriv kogemus või sündmus antud päeval.
-- rollides püsimine, rollijaotuse muutumine
-- meeskonna tööharjumuste analüüs (plaani järgimine, ajaraiskamine, ...), kas on muudatusi võrreldes eelmiste päevadega.
-
-***
-
 # 09.06
 
 ## Päeva plaan
 - Paigaldada Docker ja kõigil liikmetel see tööle saada
-- Muuta Vanilla HTML React.js-ks
+- Muuta Vanilla HTML react.js-ks
 - Front-endi ja back-endi ühendamine
 - Sisselogimine valmis saada
 - Registreerimise osa valmis saada
@@ -25,13 +15,12 @@
 - Andmebaasi sai täiendatud ning lisasime juurde tabeleid
 - Avalehe vaade sai korda tehtud ning muuga ühendatud
 
-Tegemata jäid: registreerimise front-end ja back-end ühendamine, kuna muu võttis oodatust kauem aega; Vanilla HTML-i me reacti ümber ei teinud, kuna see oli liiga aega nõudev ja otsustasime fookuse esialgu tähtsamatele asjadele panna.
+Tegemata jäid: registreerimise front-end ja back-end ühendamine, kuna muu võttis oodatust kauem aega; Vanilla HTML-i me react.js-ks ümber ei teinud, kuna see oli liiga aega nõudev ja otsustasime fookuse esialgu tähtsamatele asjadele panna.
 
 ## Koostöö
 * Omavahel suhtlesime, arutasime ning aitasime teineteist kui oli küsimusi.
-* Langetasime ühiselt otsuse ikkagi react.js-i mitte kasutada, kuna 4 liiget ei olnud seda varem õppinud ning see protsess osutus oodatust palju aega nõudvamaks ning keerulisemaks. Kui praktika lõpupoole aega jääb, siis võib-olla õpime ikkagi reacti ära ning teeme HTMLi osad reacti ümber.
+* Langetasime ühiselt otsuse ikkagi react.js-i mitte kasutada, kuna 4 liiget ei olnud seda varem õppinud ning see protsess osutus oodatust palju aega nõudvamaks ning keerulisemaks. Kui praktika lõpupoole aega jääb, siis võib-olla õpime ikkagi react.js ära ning teeme HTMLi osad ümber.
 * Aitasime üksteisel Docker tööle saada ning sellega juba katsetada.
-* Lisette koostöö ei olnud nii hea kui ta võiks, sest me leppisime kokku, et kuna me ei kasuta esialgu react.js-i, siis ta pidi enda front-end lehed ümber tegema Vanilla HTML-iks, aga kuna ta kohale ei tulnud pidi seda tema asemelt tegema Triinu. Samuti läks nüüd back-endi osa suuresti Sveni kaela (vaeseke).
 
 Päeva suurim saavutus - sisse logimise back-end ja front-endi ühendus töötab.
 
@@ -48,12 +37,6 @@ Päeva suurim saavutus - sisse logimise back-end ja front-endi ühendus töötab
 Hetkel veel vara harjumusi hinnata ja oskaks öelda vaid järgnevat:
 * Lisette hilines pea pool tundi ja teised olid kohal õigeaegselt nagu ikka.
 * Arutasime omavahel küsimusi ja otsuseid võib-olla liiga valjusti - taaskord nagu ikka.
-
-Triinu oli segaduses, üritas arusaada login ühendusest andmebaasiga ja homme üritab sellest päriselt arusaada, registreeimine parooli unustamine.
-Sven 
-Age segas react, tegi css ühtlustamist
-Sohpia segadus reactiga, lehtede ühendamine lahendaja vaates, kalkulaatori lahendused, millega ta homme tegeleb ja teda segab üldine müra ja et klassis pole õhku
-Merili react võttis palju aega ja loengud tekitasid pooliku päeva tunde, täna lehtede ühendamine, andmebaas homme teha ja segab, et Lisette hilineb koguaeg.
 
 ***
 
@@ -80,10 +63,11 @@ Tegemata jäid: Andmebaasi ühendused front-end lehtedele jäi pooleli, füüsik
 * Üks tiimiliige ei otsustanud tulla - Lisette. Mõjutas veidi ka teiste tööd, sest kõigil tekkisid vastavad tunded ja emotsioonid sellega seoses.
 * Ülejäänud meeskond suhtlesid omavahel päeva vältel ja aitasid üksteist kui vaja
 * Veidi rahulikum päev ja enamus ajast tegi iga üks oma asja, kui just liikmed ei tegelenud koos millegagi.
+* Lisette koostöö ei olnud nii hea kui ta võiks, sest me leppisime kokku, et kuna me ei kasuta esialgu react.js-i, siis ta pidi enda front-end lehed ümber tegema Vanilla HTML-iks, aga kuna ta kohale ei tulnud pidi seda tema asemel tegema Triinu. Samuti läks nüüd back-endi osa suuresti Sveni kaela (vaeseke).
 
 Päeva suurim saavutus - sai valmis registreerimise back-end 
 
-Päeva ebaõnnestumine - Api ühendused võtavad oodatust kauem aega, tekib väike ärevus, et ei jõua valmis
+Päeva ebaõnnestumine - API ühendused võtavad oodatust kauem aega, tekib väike ärevus, et ei jõua valmis
 
 ## Suhtlus kliendiga
 * Klient ei ole vastanud me meilidele.
