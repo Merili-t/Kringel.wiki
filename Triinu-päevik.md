@@ -1,3 +1,25 @@
+## Suvepraktika kokkuvõte
+
+Kui vaatan tagasi kogu suvepraktikale, siis kõige eredam ja tähenduslikum on minu jaoks olnud isiklik areng – oskamatusest arusaamise, lootusetusest lahendusteni, pidevast ekslemisest järjest teadlikuma tegutsemiseni. Praktika jooksul oli hetki, kus tundsin end täiesti läbikukkununa – kõige ekstreemsem neist oli neljapäev, mil testCreation.js megafaili vead viisid mu niikaugele, et läksin kooli tualetti nutma. See error oli suur, keeruline, täis võõrast loogikat ja otsi, mis ei tahtnud omavahel kuidagi sobituda. Kuid samal ajal just see sama fail sai lõpuks ka selleks, mille korda saamine tähendas mulle kõige rohkem – sest kui see tööle hakkas, oli tunne, et sain hakkama millegagi, mida varem poleks uskunud end suuteline olevat.
+
+See protsess – minna ühest äärmusest teise, kogeda täielikku lootusetust ja siis samas failis leida lõpuks loogika, mõte ja lahendus – sümboliseerib minu jaoks kogu suvepraktika tuuma. See ei olnud ainult tehniline õppimine, vaid ka vaimne väljakutse, kus õppisin usaldama enda visadust isegi siis, kui tunne ütleb, et ei saa hakkama. Olen nüüd julgem, osavam ja kogenum – mitte ainult koodis, vaid ka töös meeskonnaga ja enese juhtimises.
+
+### Kõige olulisem sündmus
+Kõige olulisem sündmus minu jaoks kogu suvepraktika jooksul oligi see hetk, mil me saime lõpuks tööle testCreation.js faili plokkide ja küsimuste salvestumise funktsionaalsuse. Selleks hetkeks oli see megafail meid, ja eriti mind, nädalaid vaevanud ning selle kallal töötades olin korduvalt täiesti ummikusse jooksnud. See ei olnud lihtsalt tehniline saavutus, vaid tähendas minu jaoks palju enamat: see oli hetk, kus tundsin, et olen suutnud midagi väga keerulist lõpuni lahendada – koos tiimi abiga, aga suure panusega minu enda poolt.
+See oli murdepunkt – koht, kus lootusetus vahetus edutundeks, kus kõik varasemad väiksemad oskused ja teadmised justkui kogunesid ja rakendusid. Just see kontrast – varasemast enesehaletsusest ja segadusest kindluse ja rahuloluni – jäi mulle kogu praktika jooksul kõige eredamalt meelde.
+
+### Kolm mõtet, mida suvepraktikal ennekõike õppisin:
+**1. Probleemide lahendamine on tihti lihtsalt järjekindluse küsimus.**
+Väga paljud errorid, mis alguses tundusid lahendamatud või mille peale tahtnuks kohe abi küsida, sain lõpuks lahendatud ise – kas siis aja, katsetamise või rahuliku analüüsi kaudu. Tihti ei olnud vaja mingit erilist trikki, vaid lihtsalt aega, et asi lõpuks paika loksuks.
+
+**2. Frontendi ja backendi koostöö mõistmine on keeruline, aga väga oluline.**
+Praktika jooksul sattusin justkui nende kahe maailma vahepeale – sain ülesandeks API ühendused, fetchid, andmebaasi sidumised. Just see positsioon aitas mul palju paremini mõista, kuidas frontendi ja backendi töö üksteisest sõltub, millised vead võivad tekkida ja kuidas neid süstemaatiliselt lahendada.
+
+**3. Tiimitöö ei tähenda, et kõik teevad korraga kõike – vaid et igaühel on oma roll ja rütm.**
+Meeskonnas töötamine ei tähendanud seda, et kõik pidevalt üksteise kõrval arutavad või kogu aeg kooskõlastavad. Meie dünaamika kujunes selliseks, et igaüks toimetas oma tempos, aga selge rollijaotuse ja suhtluse kaudu. Merili oli suurepärane ülesannete haldaja, Sven tegi tugeva backendi ja mina sain tegutseda seal vahel, sillana loogika ja liidese vahel. Just see tasakaal oli lõpuks kõige tõhusam.
+
+----------------------------------------------------------------------------------------------------------------------------
+
 ## ESMASPÄEV · 09.06.2025 – Alustamine ja esimene reality check
 
 Esmaspäev algas elevusega – meil oli kõigil tiimis plaan õppida Reacti ja proovida olemasolevad vaated (nt minu puhul alustuseks keemia kalkulaator ja joonistustööriist) ümber tõsta react komponentideks. React tundus teoorias loogiline ja äge – eriti kuna olime kuulnud, et see on levinud ja selle teadmine-tundmine võiks kasulik olla. Aga üsna kiirelt tuli tegelikkus kohale: komponentide tööle saamine, build’ide sättimine ja arusaam, kuidas kogu struktuur peaks töötama, osutus märgatavalt keerulisemaks, kui me lootsime.
