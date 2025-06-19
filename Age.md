@@ -1,13 +1,9 @@
-Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise,..
-koos mõttega, mida ta sellest õppis (vt eespool Kolbi mudelit).
-See võib hõlmata:
-- arenduse osa (tehnilisi oskusi, ...)
-- meeskonnas toimetamist (koostööd, arutelusid, otsuseid, ...)
-- rolle (enda rolliga toimetulek, rollis püsimist, ...)
-- kliendisuhtlust 
-- enda ja/või meeskonna tööharjumusi ja nende muutumist
-- ...
-- mida tegin kuidas läks ja mis homme paremini
+# Kokkuvõte suvepraktikast
+Minu jaoks oli kõige olulisem sündmus, kui me saime 12.06 tagasisidet ühelt ülikooli IT-mehelt, kes rääkis meile kui oluline on meeskonnas koostöö ja omavaheline suhtlus. See aitas mul mõista, et kui koostöö on halb, siis ei tule ka meie projektist midagi välja. Oma vahel on vaja pidevalt suhelda, et me saaksime kõik õigesti aru, milline peab meie rakendus välja nägema, millised peavad olema selle funktsioonid, milline peab olema kasutajaliides ning milline peab olema andmebaas. Kui mingi projekti osa jääb lonkama ja ei ole korrektselt ülesehitatud, mõjutab see kogu projekti. Kui keegi meeskonnas ei tee piisavalt koostööd ja ei suhtle teistega, on raske ülejäänud liikmetel parandada vigu ja saada funktsioonid efektiivselt tööle ilma liigse ajakaotusega. Rakenduse töötamise vigu peame lahendama koos ning tuleb kaotada mõtteviis "Mina seda koodijuppi ei kirjutanud, tekkinud viga ei ole minu probleem ja loodan, et keegi teine parandab selle ära". Kui leian vea, siis annan seda kogu meeskonnale teada, et saaksime sellele lahenduse leida.
+
+Koostöö ja omavaheline suhtlus on ka üks peamiseid asju, mida ma õppisin. Minu jaoks oli ka uus teadmine API ühendused ning kuidas neid teha. Ma ilmselt seda päris selgeks selle lühikese ajaga veel ei saanud, aga ma nüüd enam vähem mõistan kust kuidas mingeid andmeid andmebaasist kätte saada. Üks kõige olulisemaid asju, mida ma õppisin on see kui vähe ma tegelikult oskan ja veebilehe tegemisest tean.
+
+Kogu praktika andis hea algse ettekujutuse, milline hakkab tulevikus välja nägema projekti tegemine ning meeskonnavaheline koostöö. Suhtlemine liikmetega mängib palju olulisemat rolli kui ma arvasin.
 
 # Esmaspäev 09.06
 
@@ -82,7 +78,7 @@ Täna tekkis pidevalt igasugu erroreid ja kui ma midagi ära lahendasin ja korda
 # Kolmapäev 18.06
 Täna tegelesin testi koostamisel lisa nupu parandamisega, selle popupil oli ära kadunud stiil ning lisa uus plokk nupp ei töötanud. Ploki lisamise nupu sain tööle enam vähem ning andmed salvestusid andmebaasi, kuid andmebaasist tagasi front-endi ei õnnestunud saada järgmise ploki numbrit - seda ma lõpuks parandatud ei saanud ning ülesanne läks edasi Triinule katsetamiseks, kuna mul võttis see kohutavalt palju aega juba. Hiljem alustasin rakenduse põhjaliku testimisega ning selle dokumentatsiooniga.  
 
-Neljapäev 19.06
+# Neljapäev 19.06
 Täna tegelesin terve päeva rakenduse testimisega ja osade vigade parandamisega. Samuti parandasin testi eelvaate lehe, kus plokkide indikaatorite ringid olid vales kohas ning tegin õigesti töötavaks "Lõpeta testi koostamise" nupu. Koos Sveniga parandasime ja testisime uue ploki lisamise funktsiooni. Testimine võttis ootamatult rohkem aega, kuna ma ei ole seda nii väga korrektselt varem teinud. 
 
 Täna veidi õppisin kuidas oma rakendust testida, aga kuna ma testimise kursust ei ole võtnud, siis ma seda päris õigesti ei teinud. Nii lühikese ajaga ma seda ei jõudnud rohkem õppida ning uurida, kuidas seda korrektselt teha ja mida täpselt dokumentatsiooni kirja panna.
