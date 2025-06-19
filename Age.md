@@ -81,3 +81,10 @@ Täna tekkis pidevalt igasugu erroreid ja kui ma midagi ära lahendasin ja korda
 
 # Kolmapäev 18.06
 Täna tegelesin testi koostamisel lisa nupu parandamisega, selle popupil oli ära kadunud stiil ning lisa uus plokk nupp ei töötanud. Ploki lisamise nupu sain tööle enam vähem ning andmed salvestusid andmebaasi, kuid andmebaasist tagasi front-endi ei õnnestunud saada järgmise ploki numbrit - seda ma lõpuks parandatud ei saanud ning ülesanne läks edasi Triinule katsetamiseks, kuna mul võttis see kohutavalt palju aega juba. Hiljem alustasin rakenduse põhjaliku testimisega ning selle dokumentatsiooniga.  
+
+Neljapäev 19.06
+Täna tegelesin terve päeva rakenduse testimisega ja osade vigade parandamisega. Samuti parandasin testi eelvaate lehe, kus plokkide indikaatorite ringid olid vales kohas ning tegin õigesti töötavaks "Lõpeta testi koostamise" nupu. Koos Sveniga parandasime ja testisime uue ploki lisamise funktsiooni. Testimine võttis ootamatult rohkem aega, kuna ma ei ole seda nii väga korrektselt varem teinud. 
+
+Täna veidi õppisin kuidas oma rakendust testida, aga kuna ma testimise kursust ei ole võtnud, siis ma seda päris õigesti ei teinud. Nii lühikese ajaga ma seda ei jõudnud rohkem õppida ning uurida, kuidas seda korrektselt teha ja mida täpselt dokumentatsiooni kirja panna.
+
+Mulle lisandus siis ka uus roll - testija, mille võtsin üle grupist lahkunud kursusekaaslaselt.
