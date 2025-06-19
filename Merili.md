@@ -1,6 +1,6 @@
 # Suvepraktika kokkuvõte
 
-Minu jaoks oli kogu suvepraktika vältel kõige olulisem sündmus meie viimane kliendikohtumine. See hetk oli tõeliselt tähenduslik ja kandis endas mitut olulist aspekti, mis mõjutasid nii minu kui kogu meeskonna motivatsiooni ja enesetunnet.
+Minu jaoks oli kogu suvepraktika vältel kõige olulisem sündmus meie viimane kliendikohtumine. Kandis endas mitut olulist aspekti, mis mõjutasid nii minu kui kogu meeskonna motivatsiooni ja tuju.
 
 Esiteks oli see kohtumine nagu oluline verstapost kogu meie tööprotsessis. Kuigi kogu praktika jooksul oleme pidanud mitmeid väljakutseid ületama, keerulisi tehnilisi ülesandeid lahendama ja kohanema muutuvate oludega, näitas just see kohtumine, et meie pingutused ei ole olnud asjata. See hetk võimaldas meil esitleda kliendile oma seni tehtud tööd ning saada neilt otsekohest ja konstruktiivset tagasisidet. Positiivne vastukaja kinnitas, et me oleme teinud olulise sammu edasi ja see andis kindlustunde, et meie töö on hinnatud ja väärtuslik.
 
