@@ -365,10 +365,12 @@ Päeva suurim saavutus - Mingid vastused salvestuvad testi lahendamisel
 ## Päeva plaan
 - Testi koostamisel plokkide lisamine korda
 - Testi lahendamine korda
-- Preview lehe ühendamine
+- Eelvaate leht korda
 
 ## Mis sai tehtud?
-- 
+- Testi koostamisel on uue ploki lisamine korras
+- Eelvaate leht töötab korrektselt
+
 Tegemata jäid: 
 
 ## Koostöö
