@@ -16,6 +16,7 @@ See otsus oli raske, sest oli tunne, nagu loobuksin millestki "paremast", aga sa
 
 ### Tiimitöö
 Ma tundsin, et pidin ise enda töö hästi tugevalt ümber mõtestama – algne plaan ei läinud käiku, nii et pidin iseennast kohandama ja uut suunda otsima. Oli hea, et sain mõtteid jagada ja küsida tuge ja teadsin, et omavaheline suhtlus ja arutelud olid täitsa olemas. See pani mind kiiremini liikuma, isegi kui see tähendas, et päeva lõpuks olin üsna väsinud.
+
 Ma püüdsin teiste töötempoga sammu pidada, aga vahel tundsin, et olen mõnes mõttes "oma maailmas" – eriti tehniliste probleemide lahendamisel. Samas oli ka hetki, kus tundsin, et minu panus aitas teisi edasi (nt kui sain ühenduse API-ga lõpuks tööle ja sellega testida).
 
 ### Kokuvõtte
@@ -54,8 +55,11 @@ Kokkuvõttes oli päev täis vigu, parandamisi, testimisi ja ümbertegemisi – 
 ## KOLMAPÄEV · 11.06.2025 – APIde ühendused ja muu
 
 Tänane päev möödus peamiselt väiksemate funktsionaalsuste viimistlemise ja API ühenduste loomisega. Kuigi tööülesanded olid justkui pisemad, siis sisuliselt tuli sukelduda sügavamale sellesse, mida ma varem väga ei osanud – näiteks API-de loomine ja nende ühendamine front-endiga. Selle kaudu sain palju uusi oskusi ning täna oli tunne, et olen endale märkamatult saanud julgemaks ja osavamaks just JavaScripti kaudu andmete liigutamises ja käsitlemises.
+
 Kõige rohkem aega võttis joonistuselemendi kustutamise funktsioon, mis keeldus visalt töötamast, kuni lõpuks sain aru, et probleem ei olnud mitte ainult loogikas, vaid ka DOM-iga manipuleerimises. Olin mitu korda üsna lähedal sellele, et see edasi lükata, aga suutsin lõpuks rahulikult kõigesse süveneda ning kood töötab nüüd nii, nagu peab – puhtalt ja stabiilselt. See oli väga rahuldust pakkuv.
+
 Lisaks tegelesin testCreation.js failiga, mis on üsna pikk ja kohati segane, aga töötav. Sain parandatud mitmeid vigu, mis olid seotud andmete käsitlemise või sisendkontrolliga, ning nüüd tunnen, et mul on see fail NATUKE paremini „käes“, kuigi sugugi mitte täiesti.
+
 Veel üks suur osa päevast oli seotud andmebaasipäringute ja frontendi ühenduste sobitamisega – Sven tegi backendi, mina püüdsin kõrvale sobitada vastavad fetch-päringud ning kontrollida, kas kõik parameetrid ja meetodid jooksevad omavahel õigesti kokku. Tuli ka ette olukordi, kus kõik tundus õigesti tehtud, aga ühendus ikka ei toiminud – need jätan homseks debugimiseks.
 
 ### Õppisin
@@ -67,6 +71,7 @@ Veel üks suur osa päevast oli seotud andmebaasipäringute ja frontendi ühendu
 
 ### Tiimitöö 
 Tänane päev oli minu jaoks koostöiselt väga hea – Merili suutis tööjaotuse hoida hästi voolavana ja tänu tema ülesandepõhisele haldusviisile ei tekkinud mul kordagi tunnet, et ma ei teaks, mida teha. Kui sain midagi valmis, küsisin temalt otse järgmise asja ja see hoidis mind hästi tegevuses.
+
 Märgatav erinevus võrreldes varasemate päevadega oli see, et ma ei tundnud end enam nii “kinni“ olevana – olin seotud nii API poole kui ka visuaalsete funktsioonidega, ning see roll kahe maailma vahel sobib mulle hetke teadmiste-oskustega üsna hästi.
 Ka Sveniga koostöö sujus – kuigi ta tegutseb rohkem omaette, siis mulle sobib see dünaamika, kus ma saan tema loodud ühendustele JS-is külge kirjutada loogika ja liidese.
 
@@ -78,6 +83,7 @@ Tundsin, et olen saanud kindlamaks – eriti API loogika mõistmisel. Mul ei ole
 ## NELJAPÄEV · 12.06.2025 – Kõik on pahasti
 
 Tänane päev kujunes minu jaoks väga keeruliseks ja emotsionaalselt kurnavaks. Kõik algas suure errori-teatega, mille lahendamiseks pidime otsima abi Jaagupilt. Kuigi alguses tundus, et leiame peagi lahenduse, tuli varsti uus probleem ning lõpuks jõudis meieni IT osakonna spetsialist(?), kes andis teada, et kogu seni loodud API ühenduste süsteem on valesti ehitatud ja tuleb täielikult ümber teha.
+
 Seda oli väga raske vastu võtta – just siis, kui tundsin, et hakkan asjadest paremini aru saama, tuli kõik tehtu ümber lükata. Peale seda algas „puhastustöö“: kõik oma JS poolsed fetch-päringud tuli eemaldada ning oodata, kuni Sven saab backendis uue ühenduste süsteemi üles ehitada. See kogemus oli mulle väga üle jõu käiv ning tunnistan ausalt, et võtsin vahepeal hinge tõmbamiseks aega, sest tundsin end täiesti abitu ja läbikukkununa.
 
 ### Õppisin
@@ -88,6 +94,7 @@ Seda oli väga raske vastu võtta – just siis, kui tundsin, et hakkan asjadest
 
 ### Tiimitöö
 Tänane päev tõi mulle esmakordselt tugeva tunnetuse, et meie meeskonna koostöös on veel palju arenguruumi. Seni olin tundnud, et meil on sujuv tööjaotus, aga tagasiside IT-tüübilt näitas, et tegelikult vist puudub ühtne süsteem ja meil on vaja oma suhtlust ja töökorraldust oluliselt parandada.
+
 Pärast seda korraldasime koosoleku, kus arutasime avameelselt probleemidest ja leppisime kokku, et peame veelgi rohkem panustama üksteise toetusse ning info jagamisse. Merili jäi tugevaks liidriks, kes hoidis meeskonda koos ja jagas vastutust, kuid tundub, et järjest enam on Svenil backendi üle kontroll ning minu roll on rohkem backendi frontendist toetav.
 
 ### Kokkuvõte
@@ -98,7 +105,9 @@ Tänane päev oli vaimselt raske, sest pidin tunnistama, et ei ole veel valmis k
 REEDE · 13.06.2025 – Kõik ei ole tegelikult nii pahasti
 
 Peale eilset täielikku masendust oli tänases päevas ootamatult palju selgust. Sven oli eelmise päeva õhtul-öösel valmis saanud uued juhised ja muudatused fetchi süsteemis, mille alusel pidime täna hakkama ühendusi uuesti üles ehitama. Kuigi Sven ise täna kohal ei olnud, tundus meil siiski olemas olevat mingi uus vundament, millele toetuda.
+
 Ma ei saa öelda, et ma täielikult mõistsin kõike, mis toimus, aga mingi hetk päeva jooksul avastasin, et ma suudan juba aru saada, millised ühendused töötavad ja miks mõni ei tööta. Iga õnnestumine – ükskõik kui väike – tõi kaasa ehtsa rõõmutunde, nagu oleks saanud pusle killukese õigesse kohta. Mul tekkis isegi piisav arusaam, et kirjutada Svenile nimekiri sellest, milliseid backend routesid veel vaja oleks – ja see tunne, et ma tean, mida küsin, oli päris hea.
+
 Kõik ühendused veel ei tööta, osadel pole ka backend poolel lahendusi olemas, aga vähemalt on süsteem nüüd loogilisem ja töötab kindlamate sammude kaupa. Ma ei pidanud enam ehitama täielikus pimeduses.
 
 ### Õppisin
@@ -119,7 +128,9 @@ Tänane päev andis tagasi killukese lootust. Kuigi eile tundus kõik lootusetu,
 ## ESMASPÄEV · 16.06.2025 – Frustreerivad errorid
 
 Tänane päev möödus üsna üksluises rütmis – veetsin suure osa ajast erinevate erroritega maadeldes, millest enamik ei tahtnud kuidagi laheneda. Mõne puhul oli asi üsna selgelt backendis, teistega aga võis olla lihtsalt see, et olin sama koodijuppi juba liiga kaua järjest vaadanud. Ühel hetkel tekib tunne, et silm ei näe enam viga, isegi kui see on otse nina all.
+
 Kuna paljud probleemid jäid siiski lahenduseta, siis tuleb homme nendega jätkata – võib-olla on värske peaga lihtsam neid üles leida. Täna oli pigem päev, kus tuli õppida frustratsiooniga toime tulema ja leppima sellega, et kõike ei saa kohe korda. Ja võib-olla polegi see alati halb – osa õppimisest on ka läbikukkumise aktsepteerimine.
+
 Raske on eelkõige seetõttu, et väsimus koguneb ja samal ajal tundub, et tööde hulk ei vähene – pigem kasvab. Aga samas on ka arusaadav: tegu on suure projektiga ja kõik ei saagi minna libedalt. Ma üritan endale meenutada, et kui midagi ei tule välja, siis see ei tähenda, et ma oleksin loll – see tähendab lihtsalt, et ma õpin.
 
 ### Õppisin
@@ -130,6 +141,7 @@ Raske on eelkõige seetõttu, et väsimus koguneb ja samal ajal tundub, et töö
 
 ### Tiimitöö
 Meeskonnasiseselt olen endiselt see, kellele "edasi antakse" kõik errorid, millega teised juba edutult kakelnud on. See roll on korraga usaldust näitav ja veidi kurnav – vahel tunnen, et tahaks midagi muud ka teha, mitte ainult vigadega maadelda. Samas tean, et mitmed asjad, mis mulle anti, said lõpuks siiski korda ja see annab enesekindlust.
+
 Teiste väsimus on samuti tunda, aga samal ajal hoiame üksteist koos – jagame vahel oma frustratsiooni või teeme väikese pausi, et mõtted mujale saada. Vaikne mõistmine ja toetav õhkkond hoiavad siiski motivatsiooni veel elus.
 
 ### Kokkuvõte
@@ -140,6 +152,7 @@ Tänane päev ei olnud kindlasti „võidukas“, aga oli vajalik. Õppisin jäl
 ## TEISIPÄEV · 17.06.2025 – Midagi hakkab looma?
 
 Tänane päev oli endiselt täis pahurate errorite tuvastamist ja parandamist, kuid erinevalt eelmisest nädalast hakkas iga korda saadud jupp päriselt ka edu tooma. Olin jälle oma “vahepealse lüli” rollis: nii kui keegi front‑endis takerdus, maandus ülesanne minu lauale, et ma nuputaksin, kas viga on JavaScriptis või back‑endis. Ja iga kord, kui suutsin ise asjast jagu saada – näiteks logout ja login said korda – tekkis seesama pusle‑tüki‑õige‑koht rõõm, mida ma nüüd juba hästi tunnen.
+
 Kõige suurem võidurõõm tuli aga sellest, et see „frustreeriv megafail” – testCreation.js, millega olime mitut päeva maadelnud, sai lõpuks Sveni abiga andmebaasiga ühendatud. See oli minu jaoks tohutu kergendus – tundsin reaalselt, et midagi hakkab looma.
 Kliendikohtumisel ma ise ei osalenud (olin parima sõbra lõpetamisel), kuid hiljem kuulsin tiimilt, et visuaalne pool meeldis kliendile ja saime prioriteedid lõpuni selgeks rääkida. Seda oli hea kuulda – eriti teades, kui lähedal tähtaeg juba on.
 
@@ -163,6 +176,7 @@ Täna sain lõpuks hakata parandama ja lausa parendama seda, mis juba olemas�
 Päeva jooksul tegin veel kaks suuremat täiendust:
 Kasutajakonto kustutamise voog – lisasin JS‑poolsed kinnitusküsitlused ja puhastasin vanad fetchid. 
 testCreation.js järjekorraloogika – fail on endiselt “megafail”, aga nüüd salvestab andmed ära, isegi kui järjekorranumbrid veel täpselt ei klapi. 
+
 Kõrvalvõiduna sain täiesti selgeks sessionStorage’i kasutamise – varem ei kasutanud seda üldse, nüüd aga hoian seal igapäevaselt kasutaja‑ja testikonteksti. Lihtsamates failides on fetchid muutunud loogiliseks; pikkade ja keerukate puhul liigun edasi “tükeldamise” tehnikaga.
 
 ### Õppisin
@@ -178,3 +192,34 @@ Meeskonnarutiin on nüüd üsna paika loksunud. Merili jagab hommikul selged ül
 Iga päevaga tundub projekt järjest realistlikum – isegi kui testCreation.js jonnib ja mõned fetchid vajavad veel lihvi, on enamik põhifunktsioone nüüd vähemalt mingil kujul töökorras. Lõpp paistab, to‑do‑list kahaneb mõõdetavalt ja iga väike roheline „Build success“ terminalis annab uut indu. Väsimus? Jah. Ent tunne, et asjad päriselt liiguvad? Also jah.
 
 ----------------------------------------------------------------------------------------------------------------------------
+
+## NELJAPÄEV · 19.06.2025 – Viimane pingutus
+
+Tänasesse jäi koodipoolelt lahendada veel üks suur ja hulk väikseid erroreid. Suurem murekoht oli taas see testCreation.js “megafail”, kus küsimuste ja plokkide salvestamine ei toiminud õigesti. Veetsin hommikul tund–paar probleemi uurides, kuid mida rohkem ma proovisin, seda rohkem tundus, et teen asja hullemaks. Lõpuks andsin alla ja küsisin Svenilt abi – selgus, et süüdlaseks oli paar vale nimega sümbolit. See oli natuke naljakas ja natuke frustreeriv, aga vähemalt sai korda.
+
+Pärast seda võtsin järjest ette väiksemad puudujäägid:
+– mõned API ühendused,
+– nuppude ja väljade kontrollid,
+– visuaalsed parandused vahelehtedel,
+– ja pisifiksid failides, kus logika oli varem poolikuks jäänud.
+
+Kõik need said tehtud ja commitidesse kirja. Pärast lõunat liikusime sujuvalt projekti lõpetamise faasi:
+- päeviku vormistamine
+- enesereflektsioon
+- kaitsmise slaidide koostamine
+- ülevaadete kirjutamine ja failide korrastamine
+Kell 15.30-paiku oli tunne, et to-do list on lõpuks peaaegu tühi. Enam koodi ei kirjutanudki. See oli isegi natuke veider.
+
+### Õppisin
+- Mõnikord on väiksemad sümbolimuutused suuremad kui tunduvad – ja just seetõttu tasub ka lihtsates asjades lasta kellegi teise pilgul üle vaadata.
+- Pisiülesannete puhastamine on üllatavalt rahuldustpakkuv, eriti kui neid on jäänud vähe.
+- Projektide lõppfaas vajab täiesti teistsugust energiat – mitte enam loovuse plahvatust, vaid struktuuri, läbimõtlemist ja vormistamisoskust.
+- Ükski suur projekt ei saa täiesti valmis, aga piisavalt valmis on tihti just see, mis vaja.
+
+### Tiimitöö
+Täna oli tunda lõpetamisele omast vaiksemat ja süvenenumat koostööd. Igaüks nokitses omas nurgas kas koodi või dokumentatsiooni kallal. Sven aitas hommikul veel viimased backendivead siluda, Merili hoidis kaitsmise struktuuri peal ja mina parandasin järjest ülesannete lõpusaba.
+
+See, kuidas me suutsime kaose keskel fookuse leida ja lõpuks toimiva terviku kokku panna, on midagi, mille üle võib uhkust tunda. Ja ma ausalt tunnen ka.
+
+### Kokkuvõte
+Kui ma mõtlen nädal tagasi neljapäevale, mil ma istusin kooli tualetis ja nutsin, sest kõik tundus liiga suur, liiga raske ja lootusetu… siis on edasiminek täiesti hiiglaslik. Täna ma istusin samas klassis, kus nädal tagasi kõik lagunes, ja tunnen, et sain vist hakkama. Et kõik need commitid, kõik need fetchid, errorid, debugimised ja jonnivad failid olid seda väärt. Olen väsinud, aga rahul. Ja esimest korda tunnen, et võin endale lubada seda tunnet.
