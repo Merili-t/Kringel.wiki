@@ -374,13 +374,14 @@ Tegemata jäid:
 ## Koostöö
 * 
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim saavutus - Uue ploki lisamine töötab lõpuks korrektselt
 
 ## Suhtlus kliendiga
-* 
+* Klient saatis meile põhjaliku ja väga positiivse tagasiside meie rakendusele - Yay!
 
 ## Rollidest
-* 
+* Sven abistas front-end poolel.
+* Triinu rolliks on ka parandada errorid, millega teised hakkama ei saa
 
 ## Meeskonna tööharjumuste analüüs
 
