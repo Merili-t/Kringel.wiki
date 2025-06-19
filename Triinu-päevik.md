@@ -1,4 +1,4 @@
-##ESMASPÄEV · 09.06.2025 – Alustamine ja esimene reality check
+## ESMASPÄEV · 09.06.2025 – Alustamine ja esimene reality check
 
 Esmaspäev algas elevusega – meil oli kõigil tiimis plaan õppida Reacti ja proovida olemasolevad vaated (nt minu puhul alustuseks keemia kalkulaator ja joonistustööriist) ümber tõsta react komponentideks. React tundus teoorias loogiline ja äge – eriti kuna olime kuulnud, et see on levinud ja selle teadmine-tundmine võiks kasulik olla. Aga üsna kiirelt tuli tegelikkus kohale: komponentide tööle saamine, build’ide sättimine ja arusaam, kuidas kogu struktuur peaks töötama, osutus märgatavalt keerulisemaks, kui me lootsime.
 
@@ -20,6 +20,7 @@ Ma püüdsin teiste töötempoga sammu pidada, aga vahel tundsin, et olen mõnes
 
 ### Kokuvõtte
 Ma õppisin täna rohkem, kui oskasin hommikul arvata. Mitte ainult tehniliselt, vaid ka isiklikul tasandil – näiteks seda, et loobumine ei võrdu läbikukkumine. Vahel tuleb leida julgus valida lihtsam tee, sest see võimaldab edasi liikuda.
+
 ----------------------------------------------------------------------------------------------------------------------------
 
 ## TEISIPÄEV · 10.06.2025 – Ühenduste üritused
@@ -47,6 +48,7 @@ Lisette puudumine tegi asjad keerulisemaks – eriti kuna tema koodi tuli ilma s
 
 ### Kokkuvõte
 Kokkuvõttes oli päev täis vigu, parandamisi, testimisi ja ümbertegemisi – aga iga kord, kui miski lõpuks tööle hakkas, tuli tunne, et see on seda väärt. Ma tundsin, et mu oskus iseseisvalt probleeme lahendada on võrreldes eilsega juba märgatavalt paranenud. Samuti sain aru, et alati ei pea olema ekspert, et süsteemi parandada – tuleb lihtsalt püsida loogikas ja julgeda katsetada.
+
 ----------------------------------------------------------------------------------------------------------------------------
 
 ## KOLMAPÄEV · 11.06.2025 – APIde ühendused ja muu
@@ -70,6 +72,7 @@ Ka Sveniga koostöö sujus – kuigi ta tegutseb rohkem omaette, siis mulle sobi
 
 ### Kokkuvõte
 Tundsin, et olen saanud kindlamaks – eriti API loogika mõistmisel. Mul ei ole enam nii suurt hirmu uue ülesande ees, sest tean, et kui ma piisavalt süvenen, siis saan lõpuks hakkama. Samuti oli meeldiv, et koostöö voolas hästi – see hoidis päeva tasakaalus ja aitas mul rohkem fookuses püsida.
+
 ----------------------------------------------------------------------------------------------------------------------------
 
 ## NELJAPÄEV · 12.06.2025 – Kõik on pahasti
@@ -89,6 +92,7 @@ Pärast seda korraldasime koosoleku, kus arutasime avameelselt probleemidest ja 
 
 ### Kokkuvõte
 Tänane päev oli vaimselt raske, sest pidin tunnistama, et ei ole veel valmis kõigeks, mida see projekt nõuab. Samas sain väärtusliku õppetunni, et oluline on olla paindlik ja võtta aeg-ajalt samm tagasi, et võtta vastu uued lahendused. Usun, et koos meeskonnaga suudame sellest olukorrast õppida ja edasi liikuda kindlama alusega.
+
 ----------------------------------------------------------------------------------------------------------------------------
 
 REEDE · 13.06.2025 – Kõik ei ole tegelikult nii pahasti
@@ -109,6 +113,7 @@ Vaatamata Sveni puudumisele oli tema eeltöö ülioluline. Ilma selleta ei oleks
 
 ### Kokkuvõte
 Tänane päev andis tagasi killukese lootust. Kuigi eile tundus kõik lootusetu, siis täna tekkis tunne, et ehk saame lõpuks ikkagi hakkama. Ma ei julge veel kergendatult hingata, aga tunnen esimest korda pärast mitut päeva, et olen midagi päriselt korda saatnud ja oskan rohkem kui enne. Isegi kui homme või esmaspäeval tuleb uus tagasilöök – täna läks hästi ja see loeb.
+
 ----------------------------------------------------------------------------------------------------------------------------
 
 ## ESMASPÄEV · 16.06.2025 – Frustreerivad errorid
@@ -129,6 +134,7 @@ Teiste väsimus on samuti tunda, aga samal ajal hoiame üksteist koos – jagame
 
 ### Kokkuvõte
 Tänane päev ei olnud kindlasti „võidukas“, aga oli vajalik. Õppisin jälle rohkem enda kohta – eriti selles osas, kuidas ma kriisi või pettumusega toime tulen. Errorid ei saanud küll seljatatud, aga ma ei andnud alla, ja see on juba midagi. Pean meelde tuletama, et olen alles esimese aasta tudeng ja kõik see, mida teen, on osa suuremast õppimisteekonnast. Mõni päev tuleb lihtsalt vastu võtta täpselt nii, nagu ta on – ja homme proovida uuesti.
+
 ----------------------------------------------------------------------------------------------------------------------------
 
 ## TEISIPÄEV · 17.06.2025 – Midagi hakkab looma?
@@ -148,6 +154,7 @@ Väsimus on kõigil näha, aga samas on meil tekkinud kerge „laupäevasõdurit
 
 ### Kokkuvõte
 Tundub, et lõpuspurt on käivitunud. Ma olen endiselt väsinud ja veidi kergesti ärrituv, kuid iga õnnestunud fix – olgu see login, logout või megafaili päästmine – kasvatab motivatsiooni. To‑do‑list on endiselt pikk, kuid nüüd on ta vähemalt selgelt struktureeritud ja iga kriipsu peale tõmbamine paistab silma. Jääb loota, et järgmised päevad toovad sama palju väikseid võite – ja ehk isegi ühe suure.
+
 ----------------------------------------------------------------------------------------------------------------------------
 
 ## KOLMAPÄEV · 18.06.2025 – Edusammud
@@ -169,4 +176,5 @@ Meeskonnarutiin on nüüd üsna paika loksunud. Merili jagab hommikul selged ül
 
 ### Kokkuvõte
 Iga päevaga tundub projekt järjest realistlikum – isegi kui testCreation.js jonnib ja mõned fetchid vajavad veel lihvi, on enamik põhifunktsioone nüüd vähemalt mingil kujul töökorras. Lõpp paistab, to‑do‑list kahaneb mõõdetavalt ja iga väike roheline „Build success“ terminalis annab uut indu. Väsimus? Jah. Ent tunne, et asjad päriselt liiguvad? Also jah.
+
 ----------------------------------------------------------------------------------------------------------------------------
