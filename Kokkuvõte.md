@@ -2,21 +2,21 @@
 
 **Õnnestumised**
 
-- Oleme uhked enda disaini üle, mille kohta saime kapositiivset tagasiside kliendidelt.
+- Oleme uhked enda disaini üle, mille kohta saime kapositiivset tagasiside klientidelt.
 - Valmis said kõik vajalikud vahelehed koos laia funktsionaalsusega.
-- Lõime spetsiaalsed kalkulaatorid füüsika ja keemia ülesannete lahendamiseks ning canvase, kus saab visualiseerida keemia ahelaid.
+- Lõime spetsiaalsed kalkulaatorid füüsika ja keemia ülesannete lahendamiseks ning kanvase, kus saab visualiseerida keemia ahelaid.
 - Lisatud said kõik olulised vastusetüübid testi loomise lehele.
 - Pärast Lisette lahkumist muutus tiimitöö palju sujuvamaks ja efektiivsemaks. 
 - Lühikese ajaga omandasime palju uusi teadmisi.
-- Svenni liitumine tiimiga tõi väärtuslikke õpetusi ja selgitusi, mis aitasid kõigil asjadest paremini aru saada ning me saime hea backendi. 
+- Sveni liitumine tiimiga tõi väärtuslikke õpetusi ja selgitusi, mis aitasid kõigil asjadest paremini aru saada ning me saime hea backendi. 
 - Kõik olid protsessi juures täielikult kaasatud ja panustasid suure pühendumusega.
 
 **Ebaõnnestumised**
-- Alguses oli palju uusi tehnoloogiaid ja töövõtteid, mida me veel ei valdanud. 
+- Alguses oli palju uusi tehnoloogiaid ja töövõtteid, mida me veel ei vallanud. 
 -API ühenduste loomine võttis oodatust tunduvalt rohkem aega, mis mõjutas arenduse tempot.
 - Reacti oskuste puudumine. 
-- Failihaldus ja projektistruktuur olid enne suvepraktika algust segased, mis raskendasid koodi haldamist ja koostööd ning nende korrastamine võttis rohkem aega kui oleks vaja olnud.
-- Svennile antud andmebaas, mille saime Lisettelt, osutus ebatäpseks ning lisaks oli Lisette unustanud mõned olulised väljad, mille puudumist avastasime alles arenduse käigus.
+- Failihaldus ja projekti struktuur olid enne suvepraktika algust segased, mis raskendas koodi haldamist ja koostööd ning nende korrastamine võttis rohkem aega kui oleks vaja olnud.
+- Svenile antud andmebaas, mille saime Lisettelt, osutus ebatäpseks ning lisaks oli Lisette unustanud mõned olulised väljad, mille puudumist avastasime alles arenduse käigus.
 - Kogu projekti ei õnnestunud meil kahjuks lõplikult valmis saada. 
 
 
@@ -34,7 +34,7 @@ Oluline on tagada, et kõik tiimiliikmed oleksid motiveeritud ning panustaksid �
 
 **Millised olid kolm peamist tegevust või asjaolu, mis kõige enam mõjutasid meeskonnasuutlikkust positiivses suunas?**
 
-1. **Svenni liitumine tiimiga** – Tema tehnilised oskused ja rahulikud, arusaadavad seletused andsid meeskonnale tuge ja aitasid lahendada keerukamaid ülesandeid, eriti back-endi poolel.
+1. **Sveni liitumine tiimiga** – Tema tehnilised oskused ja rahulikud, arusaadavad seletused andsid meeskonnale tuge ja aitasid lahendada keerukamaid ülesandeid, eriti back-endi poolel.
 
 2. **Hetked, mil asjad hakkasid lõpuks toimima** – Kui vead said lahendatud, lehed hakkasid korrektselt tööle ja funktsionaalsus toimis, tõusis motivatsioon ja tiimi enesekindlus märgatavalt.
 
