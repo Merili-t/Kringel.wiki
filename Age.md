@@ -77,7 +77,7 @@ Endale on ka vahel vaja meelde tuletada, et see on alles mu esimese kursuse lõp
 # Teisipäev 17.06
 Täna oli parem töötada. Ma sain oma ülesannetega palju paremini hakkama ja sain erroreid parandatud. Parandasin ära Õpilaste juhendi, mis neile kuvatakse enne testi lahendamise alustamist. Seal oli viga testi aegadega - nimelt andmebaasis oli nt, et test on avatud kella 10:35-st, kuid seal lehel oli, et see on avatud kella 13:35-st. Viga tulenes sellest, et studentGuide.js-is lisas testi avamise ajale lokaalse ajavööndi juurde. Selle parandamiseks muutsin veidi testi detailides aja salvestamise formaati. Tegin ka väikseid stiili parandusi. Lisasin ka allTest vaatele tänase kuupäeva kuvamise. Testisin ka veidi testi lahendamise toimumist, aga seal oli back-end erroreid, mida ma ise ei oska parandada.
 
-Täna tekkis pidevalt igasugu erroreid ja kui ma midagi lahendasin, siis läks varem.
+Täna tekkis pidevalt igasugu erroreid ja kui ma midagi ära lahendasin ja korda sain, siis läks varem töötanud funktsioon katki.
 
 # Kolmapäev 18.06
 Täna tegelesin testi koostamisel lisa nupu parandamisega, selle popupil oli ära kadunud stiil ning lisa uus plokk nupp ei töötanud. Ploki lisamise nupu sain tööle enam vähem ning andmed salvestusid andmebaasi, kuid andmebaasist tagasi front-endi ei õnnestunud saada järgmise ploki numbrit - seda ma lõpuks parandatud ei saanud ning ülesanne läks edasi Triinule katsetamiseks, kuna mul võttis see kohutavalt palju aega juba. Hiljem alustasin rakenduse põhjaliku testimisega ning selle dokumentatsiooniga.  
