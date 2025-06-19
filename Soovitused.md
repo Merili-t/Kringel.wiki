@@ -1,6 +1,7 @@
 Lisa järgmise aasta üliõpilastele soovitused kogu kursuse üleelamiseks ja töö paremaks
 organiseerimiseks. Soovitused võivad hõlmata kogu protsessi, st ka tööd Infosüsteemide ja
 Interaktsioonidisaini kursustel.
+
 Soovitused tulevastele praktikale tulijatele / Õppetunnid, mida järgmine kord arvesse võtta
 
 1. **Alusta varajase planeerimisega** – Hea ajaplaneerimine aitab vältida liigset stressi ning tagab sujuvama ja tulemuslikuma tööprotsessi.
