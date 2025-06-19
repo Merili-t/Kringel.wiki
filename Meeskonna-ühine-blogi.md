@@ -330,21 +330,30 @@ Päeva suurim ebaõnnestumine - kui ühe asja sai korda, siis vanadel lehtedel t
 - uus plokk nupp korda
 
 ## Mis sai tehtud?
-- 
-Tegemata jäid: 
+- TestAnswers lehel kuvab kõige uuema esimesena
+- Testi koostamisel salvestab õige vastuse tüübi andmebaasi
+- Admin leht on korras 
+- Vastuseid salvestab, aga ainult lühikese ja pika tekstiga vastuseid
+- Meeskonna registreerimisel töötab failide üleslaadimine
+
+Tegemata jäid: ei salvesta ülejäänud vastusetüüpe lahendamisel andmebaasi, testi kustutamine ei tööta 
 
 ## Koostöö
-* 
+* Suhtlesime, arutlesime ja lahednasime koos erroreid
+* Küsisime palju üksteiselt abi ning vahetasime ülesandeid kui keelelgi ei õnnestunud enda ülesande täitmine
 
-Päeva suurim saavutus/ebaõnnestumine - 
+Päeva suurim saavutus - Mingid vastused salvestuvad testi lahendamisel
 
 ## Suhtlus kliendiga
-* 
+* Klient küsis meilt hinnangulehe täitmise kohta ning me palusime neil see ka meile täidetuna tagasi saata
 
 ## Rollidest
-* 
+* Püsisime enda rollides
+* Agel uus roll - rakenduse testimine
 
 ## Meeskonna tööharjumuste analüüs
+* Oluliselt harjumused ei muutunud
+* Kui siis suhtlesime rohkem, et vältida commitide konflikte
 
 ### Homme
 *
@@ -354,7 +363,9 @@ Päeva suurim saavutus/ebaõnnestumine -
 # 19.06
 
 ## Päeva plaan
-- 
+- Testi koostamisel plokkide lisamine korda
+- Testi lahendamine korda
+- Preview lehe ühendamine
 
 ## Mis sai tehtud?
 - 
@@ -380,25 +391,4 @@ Päeva suurim saavutus/ebaõnnestumine -
 
 # 20.06
 
-## Päeva plaan
-- 
-
-## Mis sai tehtud?
-- 
-Tegemata jäid: 
-
-## Koostöö
-* 
-
-Päeva suurim saavutus/ebaõnnestumine - 
-
-## Suhtlus kliendiga
-* 
-
-## Rollidest
-* 
-
-## Meeskonna tööharjumuste analüüs
-
-### Homme
-*
+KAITSMINE
