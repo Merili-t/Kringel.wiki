@@ -1,3 +1,25 @@
+# Suvepraktika kokkuvõte
+
+Minu jaoks oli kogu suvepraktika vältel kõige olulisem sündmus meie viimane kliendikohtumine. See hetk oli tõeliselt tähenduslik ja kandis endas mitut olulist aspekti, mis mõjutasid nii minu kui kogu meeskonna motivatsiooni ja enesetunnet.
+
+Esiteks oli see kohtumine nagu oluline verstapost kogu meie tööprotsessis. Kuigi kogu praktika jooksul oleme pidanud mitmeid väljakutseid ületama, keerulisi tehnilisi ülesandeid lahendama ja kohanema muutuvate oludega, näitas just see kohtumine, et meie pingutused ei ole olnud asjata. See hetk võimaldas meil esitleda kliendile oma seni tehtud tööd ning saada neilt otsekohest ja konstruktiivset tagasisidet. Positiivne vastukaja kinnitas, et me oleme teinud olulise sammu edasi ja see andis kindlustunde, et meie töö on hinnatud ja väärtuslik.
+
+Teiseks aitas see kohtumine mul end paremini tunda ka olukorras, kus projekt ei olnud veel täielikult valmis. Praktika alguses ja keskpaigas oli mul vahel tunne, et aeg ja ressursid ei pruugi piisata ning see tekitas stressi ja pettumust. Viimane kohtumine aga näitas, et me ei pea tingimata olema täiesti valmis, et saada heakskiitu ja mõistmist – oluline on protsess, areng ja püüd eesmärgi suunas. See teadmine vähendas survet ja aitas hoida positiivset meeleolu.
+
+Lisaks oli kohtumise juures oluline veel see, et avanes võimalus, et Sven saab suvepraktikale jääda ja projekti lõpuni viia. See võimalus tõi lootust ja optimismi kogu tiimile, sest teadmine, et projekt saab jätku ja lõpetatud kellegi teise poolt, aitas meil leevendada oma hirme ja muret selle pärast, et meie pingutused võivad jääda poolikuks. See teadmine aitas mul kui tiimijuhil paremini keskenduda ülesannetele, mida me veel teha saame, ning inspireeris meeskonda pingutama viimase hetkeni.
+
+1. **Tehnilised oskused sünnivad läbi katse ja eksituse.**
+Reacti, API ühenduste ja fetch-päringute loomine tundusid alguses hirmutavad, kuid iga päevaga  muutusid need loogilisemaks ja jõukohasemaks. Just praktiline pusimine andis kõige rohkem teadmisi.
+
+2. **Tiimitöö on sama tähtis kui individuaalne panus.**
+
+Kui keegi tiimist kadus või ei suhtlenud, mõjutas see kõigi teiste tööd. Samas, kui tiim töötas ühtselt, tekkis sünergia ja probleemid said kiiremini lahendatud. Õppisin, kui oluline on oma rolli täitmine ja teiste usaldamine.
+
+3. **Juhtimine tähendab toetamist, mitte kontrollimist.**
+Tiimijuhina sain aru, et edukas juhtimine ei tähenda kõike ise teha, vaid suunata teisi, leida neile sobivad ülesanded ja hoida meeleolu positiivsena ka keerulistes olukordades. See aitas mul areneda mitte ainult arendajana, vaid ka inimesena.
+
+
+
 Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise,..
 koos mõttega, mida ta sellest õppis (vt eespool Kolbi mudelit).
 See võib hõlmata:
@@ -102,3 +124,17 @@ Selle lehe tööle saamine oli kindlasti päeva suurim õnnestumine – fetch-p�
 Kuna täna oli viimane täispikk päev koodi kirjutades, siis ei jäänud ma ühe probleemi taha liiga kauaks kinni. Liikusin edasi admin-lehele, kus tegin mõned väiksemad parandused ja kontrollisin, et kõik funktsioonid töötaksid ootuspäraselt. Proovisin tööle panna ka testi kustutamise nuppu kõigi testide lehel, kuid ka see jäi kahjuks pooleli.
 
 Lisaks alustasin README.md faili koostamist ning lõin esimesed slaidid esitluse jaoks. Suhtlesin ka klientidega, paludes neil saata oma hinnang ja tagasiside tehtule, et seda saaksin hiljem kaitsmisel kasutada. 
+
+
+## 19.06
+
+Hommikul viisin tiimijuhina läbi meie viimase ametliku koosoleku suvepraktika raames. Fookuses oli päeva selge eesmärk: fixida nii palju kui võimalik, et homme kaitsmisel saaksime enesekindlalt esitleda oma tehtud tööd.
+
+Võtsin enda peale esitluse slaidide loomise ning projekti README.md faili koostamise. Soovisin, et README oleks visuaalselt esinduslik ja sisukas, seega panustasin sellesse põhjalikumalt – töö võttis oodatust rohkem aega, kuid jäin lõpptulemusega rahule.
+
+Pärast lõunapausi korraldasin väiksema arutelu, kus vaatasime tiimiga üle dokumentatsioonis esitatud küsimused. Arutasime läbi vastused ning hiljem asusin klassis neid struktureeritult ümber kirjutama – sealhulgas kokkuvõtted, hinnangud ja soovitused.
+
+Lisaks kontrollisin päeva jooksul läbi kõik projekti lehed, veendumaks nende töökorras toimimises. Märkisin üles kõik ebakõlad ning suunasin need parandamiseks vastavatele tiimiliikmetele.
+
+Päeval saime kätte ka klientide hinnanguvormi. Positiivne tagasiside tõstis kogu tiimi tuju ja kinnitas, et meie pingutused on olnud tulemuslikud ja hinnatud.
+
