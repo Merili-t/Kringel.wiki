@@ -16,7 +16,7 @@ Soovitused tulevastele praktikale tulijatele / Õppetunnid, mida järgmine kord 
 
 6. **Ole tagasihoidlik ja realistlik** – Ära ülehinda oma oskusi. Ole valmis õppima ja küsima abi, kui vaja.
 
-7. **Valmista end ette vigadega tegelemiseks** – Errorid on arenduse paratamatu osa. Õpi neid lugema, mõistma ja lahendama
+7. **Valmista end ette vigadega tegelemiseks** – Errorid on arenduse paratamatu osa. Õpi neid lugema, mõistma ja lahendama.
 
 8. **Võtke aega ühisteks lõunapausideks** – Koos söömine aitab luua parema tiimitunde ja vähendab pingeid.
 
